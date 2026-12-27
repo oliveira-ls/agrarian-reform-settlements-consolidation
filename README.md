@@ -1,5 +1,5 @@
 
-# A saída invisível: consolidação por prazo e registro público nos assentamentos da reforma agrária no Brasil
+# Procedimentos para análise da consolidação dos assentamentos da reforma agrária no Brasil
 
 ## Apresentação
 
