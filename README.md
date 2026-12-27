@@ -92,9 +92,11 @@ As análises foram desenvolvidas em Python 3.12.3, utilizando as seguintes bibli
 
 Para a leitura automatizada dos atos, foi utilizado o modelo Qwen3.8-27B, quantizado em NVFP4 e executado por meio do vLLM 0.24.0.
 
-## Referência do estudo
+## Artigo relacionado
 
 **A saída invisível: consolidação por prazo e registro público nos assentamentos da reforma agrária no Brasil.**
+
+Este artigo apresenta os resultados da pesquisa desenvolvida com base nos dados, procedimentos metodológicos e análises disponibilizados neste repositório.
 
 ## Licença e utilização
 
