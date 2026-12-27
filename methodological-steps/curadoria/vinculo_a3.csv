@@ -1,0 +1,1068 @@
+id,arquivo,chave,transformacao,situacao,nota
+A3-0029,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,universo,,vinculado,universo de projetos
+A3-0032,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,vencidos depois de 03/11/2021
+A3-0034,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.familias,,vinculado,familias desses projetos
+A3-0035,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fase07,,vinculado,na fase 07 do cadastro
+A3-0036,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=v(""fase_sem_ato.ate_ref.projetos"")-v(""fase_sem_ato.ate_ref.fase07"")",,vinculado,fora da fase 07
+A3-0037,data/processed/artigo_03/dou/h1_publicacao.json,referencia.por_efeito.Consolidação.ultimo_ano,,vinculado,último ano dos atos de consolidação do conjunto de referência
+A3-0038,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.limite_95_pior_divisao,,vinculado,limite de falsos negativos nas duas auditorias
+A3-0039,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,populacao,,vinculado,atos posteriores a 2004 lidos so pelo modelo
+A3-0041,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.fracao_limite,pct,vinculado,13 de 615
+A3-0042,data/processed/artigo_03/medidas/aplicacao_k.json,"=(v(""inf.por_classe.antes_do_prazo[0]"")+v(""inf.por_classe.antes_do_prazo[2]""))/(v(""inf.por_classe.antes_do_prazo[0]"")+v(""inf.por_classe.antes_do_prazo[1]"")+v(""inf.por_classe.antes_do_prazo[2]""))",pct,vinculado,"agua decidida antes do prazo, regra pre-registrada (k infinito)"
+A3-0057,,,,citado,"numero da literatura (Robles 2018), nao calculado"
+A3-0060,,,,citado,"numero da literatura (Robles 2018), nao calculado"
+A3-0075,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,
+A3-0081,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.familias,,vinculado,
+A3-0085,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fase07,,vinculado,
+A3-0087,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,
+A3-0088,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=v(""fase_sem_ato.ate_ref.projetos"")-v(""fase_sem_ato.ate_ref.fase07"")",,vinculado,
+A3-0098,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,lista_federal.classes.ate_ref.sem_ato,,vinculado,lista federal sem exigir perimetro
+A3-0099,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,lista_federal.classes.ate_ref.familias_sem_ato,,vinculado,
+A3-0100,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=min(v(""defasagem.mais_1_anos.ate_ref.sem_ato""),v(""defasagem.mais_2_anos.ate_ref.sem_ato""),v(""defasagem.mais_3_anos.ate_ref.sem_ato""))",,vinculado,menor das defasagens de 1 a 3 anos
+A3-0101,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=max(v(""defasagem.mais_1_anos.ate_ref.sem_ato""),v(""defasagem.mais_2_anos.ate_ref.sem_ato""),v(""defasagem.mais_3_anos.ate_ref.sem_ato""))",,vinculado,maior das defasagens de 1 a 3 anos (2 anos)
+A3-0102,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_2021_11_03.sem_ato,,vinculado,
+A3-0107,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_2017_06_01.sem_ato,,vinculado,
+A3-0112,data/processed/artigo_03/dou/h1_publicacao.json,referencia.por_efeito.Consolidação.primeiro_ano,,vinculado,primeiro ano dos atos de consolidação do conjunto de referência
+A3-0113,data/processed/artigo_03/dou/h1_publicacao.json,referencia.por_efeito.Consolidação.ultimo_ano,,vinculado,último ano dos atos de consolidação do conjunto de referência
+A3-0115,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,atos_com_codigo_citado,,vinculado,
+A3-0116,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos,,vinculado,
+A3-0120,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,depois_2004.mencoes_com_codigo,,vinculado,
+A3-0121,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,depois_2004.mencoes,,vinculado,
+A3-0122,data/processed/artigo_03/medidas/aplicacao_k.json,"=(v(""inf.por_classe.antes_do_prazo[0]"")+v(""inf.por_classe.antes_do_prazo[2]""))/(v(""inf.por_classe.antes_do_prazo[0]"")+v(""inf.por_classe.antes_do_prazo[1]"")+v(""inf.por_classe.antes_do_prazo[2]""))",pct,vinculado,
+A3-0162,data/processed/artigo_03/dou/h1_publicacao.json,referencia.por_efeito.Consolidação.ultimo_ano,,vinculado,nenhum ato de consolidação depois de 2004: de_2005_em_diante é zero
+A3-0177,data/processed/artigo_03/auditoria/a_universo.json,sipra_projetos,,vinculado,projetos da relacao publica
+A3-0178,data/processed/artigo_03/auditoria/a_universo.json,cobertura.sipra_com_perimetro,,vinculado,projetos com perimetro
+A3-0179,data/processed/artigo_03/auditoria/a_universo.json,"=v(""cobertura.sipra_com_perimetro"")/v(""sipra_projetos"")",pct,vinculado,8.090 de 9.964
+A3-0180,data/processed/artigo_03/auditoria/a_universo.json,fora_vs_coberto.capacidade_do_relatorio_coberta,,vinculado,"capacidade dos projetos com perimetro, coluna 5 do relatorio"
+A3-0181,data/processed/artigo_03/auditoria/a_universo.json,sipra_totais.coluna5_capacidade_do_relatorio,,vinculado,"capacidade, coluna 5 do relatorio"
+A3-0182,data/processed/artigo_03/auditoria/a_universo.json,fora_vs_coberto.share_capacidade_do_relatorio_coberta,pct,vinculado,
+A3-0183,data/processed/artigo_03/auditoria/a_fluxo_universo.json,cobertura_modalidades_federais.cobertura,pct,vinculado,prefixo como escrito na relacao
+A3-0184,data/processed/artigo_03/auditoria/a_fluxo_universo.json,cobertura_modalidades_federais.com_perimetro,,vinculado,
+A3-0185,data/processed/artigo_03/auditoria/a_fluxo_universo.json,cobertura_modalidades_federais.projetos,,vinculado,"conta os 2 projetos escritos PA. fora das modalidades, universo() os conta como PA (7.996, cobertura 93,6% igual)"
+A3-0186,data/processed/artigo_03/auditoria/a_cobertura_por_prefixo.csv,prefixo=PA|cobertura,pct,vinculado,
+A3-0187,data/processed/artigo_03/auditoria/a_cobertura_por_prefixo.csv,prefixo=PE|cobertura,pct,vinculado,projetos estaduais
+A3-0188,data/processed/artigo_03/auditoria/a_fluxo_universo.json,"=min(v(""cobertura_quilombola.RTQ.cobertura""),v(""cobertura_quilombola.RTRQ.cobertura""),v(""cobertura_quilombola.TQ.cobertura""),v(""cobertura_quilombola.QUILOMBOLA.cobertura""))",pct,vinculado,"menor cobertura entre RTQ, RTRQ, TQ e QUILOMBOLA"
+A3-0189,data/processed/artigo_03/auditoria/a_fluxo_universo.json,"=max(v(""cobertura_quilombola.RTQ.cobertura""),v(""cobertura_quilombola.RTRQ.cobertura""),v(""cobertura_quilombola.TQ.cobertura""),v(""cobertura_quilombola.QUILOMBOLA.cobertura""))",pct,vinculado,"maior cobertura quilombola, RTRQ, 2 de 175"
+A3-0190,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2019 em diante|cobertura,pct,vinculado,
+A3-0191,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2019 em diante|com_perimetro,,vinculado,
+A3-0192,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2019 em diante|projetos,,vinculado,
+A3-0194,,,,parametro,"minimo de 10 domicilios, constante de universo() em divisao_amostra.py"
+A3-0196,data/processed/artigo_03/dou/demonstracao/clausula_pronaf.json,atos_com_clausula_entre_candidatos,,vinculado,
+A3-0197,data/processed/artigo_03/dou/h1_publicacao.json,referencia.atos,,vinculado,atos candidatos da busca no DOU
+A3-0198,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.lista.projetos,,vinculado,
+A3-0199,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.com_perimetro.saem,,vinculado,
+A3-0200,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.modalidade_federal.saem,,vinculado,
+A3-0201,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.obtencao_sem_reconhecimento.saem,,vinculado,
+A3-0202,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.ao_menos_10_domicilios.saem,,vinculado,
+A3-0203,,,,parametro,minimo de 10 domicilios
+A3-0204,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.universo.saem,,vinculado,
+A3-0205,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.universo.projetos,,vinculado,igual a divisao da amostra
+A3-0206,data/processed/artigo_03/auditoria/a_fluxo_universo.json,fluxo.lista.projetos,,vinculado,
+A3-0223,,,,documental,codigos de fase do dicionario de dados da relacao do SIPRA
+A3-0224,,,,documental,codigos de fase do dicionario de dados da relacao do SIPRA
+A3-0236,data/processed/artigo_03/auditoria/c2_distribuidoras.json,distribuidoras,,vinculado,
+A3-0239,data/processed/artigo_03/auditoria/c2_distribuidoras.json,por_data_final.31/12/2025,,vinculado,
+A3-0248,data/processed/artigo_03/auditoria/c_energia.json,"=v(""ligacao_por_area[1].localizadas"")/v(""ligacao_por_area[1].ucs"")",pct,vinculado,"area NU, rural"
+A3-0249,data/processed/artigo_03/auditoria/c_energia.json,ligacao_por_area[1].ucs,x/1e6,vinculado,milhoes
+A3-0250,data/processed/artigo_03/auditoria/c_energia.json,distribuidoras.n,,vinculado,
+A3-0251,data/processed/artigo_03/auditoria/c2_distribuidoras.json,distribuidoras,,vinculado,
+A3-0254,data/processed/artigo_03/auditoria/c2_distribuidoras.json,sem_ucbt[0].dist,,vinculado,publica so media tensao
+A3-0255,data/processed/artigo_03/auditoria/c_energia.json,consistencia_espacial_amostra_rural.share_dentro,pct,vinculado,
+A3-0256,data/processed/artigo_03/auditoria/c_energia.json,consistencia_espacial_amostra_rural.pontos_com_municipio_valido,,vinculado,
+A3-0257,,,,parametro,"LIMIT 200000 em auditoria_c_energia.py, amostra por hash semeado"
+A3-0258,data/processed/artigo_03/auditoria/c_energia.json,consistencia_espacial_amostra_rural.dentro_do_municipio,,vinculado,
+A3-0259,data/processed/artigo_03/auditoria/b3_codigo_setor.json,fora_da_malha_ou_dos_agregados.setores,,vinculado,"passagem pelo codigo do CNEFE, a conferir na copia limpa"
+A3-0260,data/processed/artigo_03/auditoria/b3_codigo_setor.json,fora_da_malha_ou_dos_agregados.share_domicilios_dentro,pct,vinculado,
+A3-0263,data/processed/artigo_03/auditoria/b_passagem_malha.json,domicilios_dentro_total,x/1e6,vinculado,milhoes
+A3-0264,data/processed/artigo_03/auditoria/b_passagem_malha.json,assentamentos,,vinculado,
+A3-0265,data/processed/artigo_03/auditoria/b_passagem_malha.json,sem_nenhum_endereco,,vinculado,
+A3-0266,data/processed/artigo_03/auditoria/b_passagem_malha.json,com_menos_de_10_domicilios,,vinculado,
+A3-0267,,,,parametro,limiar de 10 domicilios
+A3-0268,data/processed/artigo_03/auditoria/b_passagem_malha.json,com_menos_de_30_domicilios,,vinculado,
+A3-0269,,,,parametro,limiar de 30 domicilios
+A3-0270,,,,parametro,minimo de 10 domicilios
+A3-0271,,,,parametro,30 domicilios na sensibilidade
+A3-0272,data/processed/artigo_03/auditoria/b_passagem_malha.json,"setores_por_assentamento_quantis[""0.5""]",,vinculado,mediana
+A3-0273,data/processed/artigo_03/auditoria/b_passagem_malha.json,"pureza_dos_setores_tocados_quantis[""0.5""]",,vinculado,mediana
+A3-0274,data/processed/artigo_03/auditoria/b_passagem_malha.json,setores_tocados,,vinculado,
+A3-0275,data/processed/artigo_03/auditoria/b_passagem_malha.json,"pureza_dos_setores_tocados_quantis[""0.25""]",,vinculado,primeiro quartil
+A3-0276,data/processed/artigo_03/auditoria/b2_sigilo_malha.json,V00001_suprimido,,vinculado,igual nos quatro temas
+A3-0277,data/processed/artigo_03/auditoria/b2_massa_suprimida_malha.json,agua.massa_ponderada_por_dom_dentro,pct,vinculado,
+A3-0278,data/processed/artigo_03/auditoria/b2_sigilo_malha.json,V00001_suprimido,,vinculado,"setores com total suprimido, carencia de 0 a 1"
+A3-0279,scripts/analysis/artigo_03/medidas/agua.py,,,parametro,limite inferior da carencia no setor com total suprimido
+A3-0280,scripts/analysis/artigo_03/medidas/agua.py,,,parametro,limite superior da carencia no setor com total suprimido
+A3-0281,data/processed/artigo_03/auditoria/d_acesso.json,snv.km_total,mil,vinculado,mil km
+A3-0282,data/processed/artigo_03/auditoria/d_acesso.json,osm_ate_5km_dos_perimetros.share_com_surface,pct,vinculado,
+A3-0283,data/processed/artigo_03/auditoria/d_acesso.json,osm_ate_5km_dos_perimetros.vias,x/1e6,vinculado,milhoes
+A3-0284,,,,parametro,"faixa de 5 km, buffer(5000) em auditoria_d_acesso.py"
+A3-0285,data/processed/artigo_03/auditoria/d_acesso.json,mapeamento_osm_por_assentamento.sem_via_mapeada_dentro_do_perimetro,,vinculado,
+A3-0292,,,,norma,"Lei 8.629/1993, art. 17, paragrafo 6"
+A3-0293,,,,norma,"Lei 8.629/1993, art. 17, paragrafo 7"
+A3-0299,,,,norma,"prazo legal de 15 anos, Lei 8.629/1993, art. 17, paragrafo 6"
+A3-0303,,,,norma,"Decreto 9.311/2018, art. 47, paragrafo 2"
+A3-0313,,,,norma,"IN 99/2019, art. 89, paragrafo 2"
+A3-0314,,,,norma,"IN 99/2019, art. 99"
+A3-0315,,,,norma,"IN 99/2019, art. 101"
+A3-0319,,,,norma,"IN 106/2021, art. 21"
+A3-0329,,,,norma,"IN 99/2019, art. 89"
+A3-0336,,,,norma,"IN 106/2021, art. 7"
+A3-0337,,,,norma,"IN 106/2021, paragrafo 3"
+A3-0338,,,,norma,"IN 106/2021, paragrafo 5"
+A3-0345,,,,norma,"IN 106/2021, art. 8, paragrafo 5"
+A3-0347,,,,norma,"IN 106/2021, paragrafo 5"
+A3-0401,,,,norma,"IN 99/2019, art. 89"
+A3-0421,,,,norma,"Lei 8.629/1993, art. 17, paragrafo 6"
+A3-0426,,,,norma,"IN 106/2021, art. 7, paragrafo 5"
+A3-0428,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos,,vinculado,atos mantidos pela regra estreita
+A3-0429,data/processed/artigo_03/dou/h1_publicacao.json,referencia.atos,,vinculado,
+A3-0430,,,,documental,"modelo Qwen3.8-27B, registrado em articles/artigo_03_tipologia_indice_modelagem/analise/dou/desvio_leitura_agente.md"
+A3-0431,,,,documental,"versao do vLLM, registrada em articles/artigo_03_tipologia_indice_modelagem/analise/dou/desvio_leitura_agente.md"
+A3-0432,,,,parametro,temperature 0 em leitura_agente.py
+A3-0433,,,,parametro,max_tokens 600 em leitura_agente.py
+A3-0434,data/processed/artigo_03/dou/h1_publicacao.json,referencia.lidos_por_pessoas,,vinculado,
+A3-0435,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,leitores.resposta_principal.unidades,,vinculado,atos lidos pelos quatro leitores
+A3-0436,data/processed/artigo_03/dou/h1_publicacao.json,"=v(""referencia.lidos_por_pessoas"")-v(""data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json::leitores.resposta_principal.unidades"")",,vinculado,atos lidos por uma pessoa
+A3-0437,,,,parametro,criterio pre-registrado do portao 2
+A3-0438,data/processed/artigo_03/dou/h1_publicacao.json,referencia.lidos_por_pessoas,,vinculado,
+A3-0441,,,,documental,codificacao dupla de 100 ligacoes prevista no protocolo
+A3-0444,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,"=v(""concordancia_por_atributo.codigo.area[0]"")/v(""concordancia_por_atributo.codigo.area[1]"")",pct,vinculado,33 de 56
+A3-0445,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,"=v(""concordancia_por_atributo.codigo.capacidade[0]"")/v(""concordancia_por_atributo.codigo.capacidade[1]"")",pct,vinculado,31 de 56
+A3-0448,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.codigo[0],,vinculado,
+A3-0449,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.codigo[1],,vinculado,
+A3-0450,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.nome_municipio[0],,vinculado,
+A3-0451,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.nome_municipio[1],,vinculado,
+A3-0452,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,acaso.duas_partes_media_por_uf,,vinculado,
+A3-0453,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,"=v(""data_duas_partes.nome_municipio[0]"")/v(""data_duas_partes.nome_municipio[1]"")",,vinculado,84/89
+A3-0454,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,acaso.duas_partes_media_por_uf,,vinculado,
+A3-0455,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,"=v(""data_duas_partes.codigo[0]"")/v(""data_duas_partes.codigo[1]"")",,vinculado,56/57
+A3-0456,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,acaso.duas_partes_media_por_uf,,vinculado,
+A3-0457,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.precisao_corrigida,,vinculado,
+A3-0458,,,,parametro,nivel do intervalo
+A3-0459,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.ic95_bootstrap_corrigida[0],,vinculado,
+A3-0460,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.ic95_bootstrap_corrigida[1],,vinculado,
+A3-0461,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.precisao_corrigida,(1-x)*100,vinculado,cerca de 4 em 100
+A3-0462,,,,documental,denominador de 4 em 100
+A3-0466,,,,formula,constante de formula
+A3-0467,,,,formula,constante de formula
+A3-0468,,,,formula,constante de formula
+A3-0469,,,,formula,constante de formula
+A3-0470,,,,formula,constante de formula
+A3-0471,,,,formula,constante de formula
+A3-0472,,,,formula,constante de formula
+A3-0473,,,,formula,constante de formula
+A3-0474,,,,formula,constante de formula
+A3-0475,data/processed/artigo_03/medidas/aplicacao_k.json,pior_caso_vacancia.pureza_minima_zero,,vinculado,
+A3-0476,data/processed/artigo_03/medidas/aplicacao_k.json,pior_caso_vacancia.projetos,,vinculado,
+A3-0477,,,,formula,constante de formula
+A3-0478,,,,formula,constante de formula
+A3-0479,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,quantil 95% ponderado
+A3-0482,,,,parametro,"faixa de 100 m da energia, executa_medidas.py"
+A3-0483,,,,parametro,faixa de 500 m da energia
+A3-0484,,,,parametro,faixa de 0 m da energia
+A3-0485,,,,parametro,corte de 5 km do acesso
+A3-0486,,,,parametro,4 km no intervalo do acesso
+A3-0487,,,,parametro,6 km no intervalo do acesso
+A3-0488,,,,parametro,corte de 5 km
+A3-0489,,,,parametro,2 km na robustez
+A3-0490,,,,parametro,10 km na robustez
+A3-0491,,,,parametro,"corte c = 0,5"
+A3-0492,,,,parametro,"corte 0,3 na sensibilidade"
+A3-0493,,,,parametro,"corte 0,7 na sensibilidade"
+A3-0494,,,,citado,"completude do OpenStreetMap (Barrington-Leigh e Millard-Ball, 2017)"
+A3-0497,,,,parametro,erro epsilon do protocolo
+A3-0498,,,,parametro,piso da margem igual a epsilon
+A3-0499,data/processed/artigo_03/medidas/margem_energia.json,cadunico.margem_medida,,vinculado,
+A3-0501,,,,formula,constante de formula
+A3-0502,,,,formula,constante de formula
+A3-0503,,,,parametro,k = 1 do indice de Alkire e Foster
+A3-0504,articles/artigo_03_tipologia_indice_modelagem/protocolo_metodologico_A3-F2_v2.1.md,,,documental,"versão do protocolo registrado, nome do arquivo"
+A3-0534,,,,parametro,"intervalo percentil de 95% do bootstrap, protocolo 2.1 seção 10"
+A3-0535,,,,parametro,"limiar do setor puro, protocolo 2.1 seção 8"
+A3-0536,,,,parametro,"limiar do setor puro, protocolo 2.1 seção 8"
+A3-0537,,,,parametro,"nível do critério registrado de H4, protocolo 2.1 seção 3"
+A3-0540,articles/artigo_03_tipologia_indice_modelagem/protocolo_metodologico_A3-F2_v2.1.md,,,documental,registro do desvio de 04/11 na seção 16 do protocolo 2.1: conferência de 200 réplicas no universo anterior à correção
+A3-0541,articles/artigo_03_tipologia_indice_modelagem/protocolo_metodologico_A3-F2_v2.1.md,,,documental,"número de réplicas da conferência de 04/11, mesmo registro"
+A3-0542,,,,formula,"(1 - 0,05/3) x 100, correção de Bonferroni para três intervalos"
+A3-0545,data/processed/artigo_03/resultados/portao7/h4_1000.json,replicas_h4,,vinculado,
+A3-0546,,,,parametro,"nível do critério registrado de H4, protocolo 2.1 seção 3"
+A3-0547,data/processed/artigo_03/resultados/portao7/h4_1000.json,"h4.[""0.0""].taxa",pct,vinculado,
+A3-0548,data/processed/artigo_03/resultados/portao7/h4_1000.json,"h4.bonferroni.[""0.0""].taxa",pct,vinculado,
+A3-0549,data/processed/artigo_03/resultados/portao7/h4_1000.json,"=(lambda k,n,z:(k/n+z*z/(2*n)-z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('h4.bonferroni.[""0.0""].rejeicoes'),v('h4.bonferroni.[""0.0""].replicas'),1.959963984540054)",pct,vinculado,"limite de Wilson recalculado das contagens, a saída grava 4 casas (0,0425)"
+A3-0550,data/processed/artigo_03/resultados/portao7/h4_1000.json,"=(lambda k,n,z:(k/n+z*z/(2*n)+z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('h4.bonferroni.[""0.0""].rejeicoes'),v('h4.bonferroni.[""0.0""].replicas'),1.959963984540054)",pct,vinculado,limite de Wilson recalculado das contagens
+A3-0551,,,,parametro,"fração da parte exploratória, protocolo 2.1 seção 10"
+A3-0552,data/processed/artigo_03/portao6/registro_portao6.json,projetos_exploratoria,,vinculado,
+A3-0553,data/processed/artigo_03/amostra/divisao_amostra.csv,parte=exploratoria|#componente,,vinculado,
+A3-0554,data/processed/artigo_03/resultados/confirmatoria.json,projetos_confirmatoria,,vinculado,
+A3-0555,data/processed/artigo_03/portao6/registro_portao6.json,h2.lambda_escolhido,,vinculado,
+A3-0556,,,,documental,"nome do algoritmo de hash SHA-256, não é resultado"
+A3-0559,data/processed/artigo_03/portao6/registro_portao6.json,h4.bootstrap.reamostras,,vinculado,
+A3-0560,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,limites.projetos_conferidos,,vinculado,"diferença máxima 0,0 em limites.max_diferenca"
+A3-0561,,,,parametro,"limiar de 10^-12; diferenças medidas de 6e-15 (binomial), 9e-15 (hipergeométrica) e 7e-15 (programa inteiro) em conferencia_portao7.json, secao9"
+A3-0562,,,,parametro,expoente do mesmo limiar
+A3-0563,,,,parametro,"erro relativo simulado de 10%, chave 0.1 da cobertura"
+A3-0564,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"cobertura.[""0.1""].media",pct,vinculado,
+A3-0565,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"cobertura.[""0.2""].media",pct,vinculado,
+A3-0566,,,,parametro,"erro relativo simulado de 20%, chave 0.2 da cobertura"
+A3-0567,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"=100*(1-v('cobertura.[""0.1""].media'))",,vinculado,projetos em 100 com a fração fora do intervalo
+A3-0568,,,,formula,base da leitura em 1 de cada 100
+A3-0569,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,projetos_puros_validados,,vinculado,
+A3-0570,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,=v('misturas')/v('projetos_puros_validados'),,vinculado,misturas por projeto
+A3-0571,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,quantil 95% ponderado
+A3-0572,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].cobertura",pct,vinculado,
+A3-0573,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,misturas,,vinculado,
+A3-0574,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].largura_mediana",,vinculado,
+A3-0575,data/processed/artigo_03/medidas/aplicacao_k.json,"[""1.48""].largura_mediana",,vinculado,
+A3-0576,data/processed/artigo_03/medidas/aplicacao_k.json,pior_caso_vacancia.projetos,,vinculado,
+A3-0577,data/processed/artigo_03/dou/h1_publicacao.json,fases_por_classe.vencido_ate_2017.projetos,,vinculado,
+A3-0580,data/processed/artigo_03/dou/h1_publicacao.json,=v('quadro_lei_fase07_ato.vencido_ate_2017.fase07_True.com_ato')+v('quadro_lei_fase07_ato.vencido_ate_2017.fase07_True.sem_ato'),,vinculado,
+A3-0581,data/processed/artigo_03/dou/h1_publicacao.json,"=v('fases_por_classe.vencido_ate_2017.por_fase.[""07""]')/v('fases_por_classe.vencido_ate_2017.projetos')",pct,vinculado,
+A3-0583,data/processed/artigo_03/dou/h1_publicacao.json,"=(v('fases_por_classe.vencido_ate_2017.por_fase.[""05""]')+v('fases_por_classe.vencido_ate_2017.por_fase.[""06""]'))/v('fases_por_classe.vencido_ate_2017.projetos')",pct,vinculado,
+A3-0584,,,,norma,código da fase do SIPRA
+A3-0585,,,,norma,código da fase do SIPRA
+A3-0586,data/processed/artigo_03/dou/h1_publicacao.json,H1.universo,,vinculado,
+A3-0587,data/processed/artigo_03/dou/h1_publicacao.json,"fases_por_classe.vencido_depois_2017.por_fase.[""07""]",,vinculado,
+A3-0588,data/processed/artigo_03/dou/h1_publicacao.json,"=v('fases_por_classe.vencido_depois_2017.por_fase.[""07""]')/v('fases_por_classe.vencido_depois_2017.projetos')",pct,vinculado,
+A3-0590,data/processed/artigo_03/dou/h1_publicacao.json,fases_por_classe.antes_do_prazo.projetos,,vinculado,nenhum na fase 07: a chave 07 não aparece em fases_por_classe.antes_do_prazo
+A3-0591,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos,,vinculado,
+A3-0594,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.atos_ligados,,vinculado,
+A3-0595,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.atos_ligados_sem_suspeitas,,vinculado,
+A3-0596,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.projetos_ligados,,vinculado,
+A3-0598,data/processed/artigo_03/dou/h1_publicacao.json,atos_ligados_ao_universo.projetos_ligados_fora_do_universo,,vinculado,os 12 só com ato que desfaz estão em ligacoes.projetos_so_com_ato_que_desfaz
+A3-0599,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.projetos_das_ligacoes_suspeitas,,vinculado,
+A3-0600,data/processed/artigo_03/dou/h1_publicacao.json,atos_ligados_ao_universo.projetos_com_ato_de_consolidacao,,vinculado,
+A3-0602,data/processed/artigo_03/resultados/confirmatoria.json,h2.ganho,,vinculado,
+A3-0603,,,,parametro,"nível do intervalo de bootstrap, protocolo 2.1 seção 10"
+A3-0604,data/processed/artigo_03/resultados/confirmatoria.json,h2.ic95[0],,vinculado,
+A3-0605,data/processed/artigo_03/resultados/confirmatoria.json,h2.ic95[1],,vinculado,
+A3-0606,data/processed/artigo_03/resultados/confirmatoria.json,h2.projetos,,vinculado,
+A3-0607,data/processed/artigo_03/resultados/confirmatoria.json,h2.fase07,,vinculado,
+A3-0609,data/processed/artigo_03/dou/h1_publicacao.json,referencia.atos,,vinculado,
+A3-0610,data/processed/artigo_03/dou/agente/censo_qwen.jsonl,ancorado=True|#,,vinculado,respostas do modelo com trecho decisivo achado literalmente no ato
+A3-0611,data/processed/artigo_03/dou/agente/censo_qwen.jsonl,=v('ancorado=True|#')/v('|#'),pct,vinculado,
+A3-0612,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,leitores.resposta_principal.unidades,,vinculado,
+A3-0613,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,leitores.efeito.unidades,,vinculado,"atos comuns que decidem, unidades da concordância sobre o efeito"
+A3-0614,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,=v('leitores.resposta_principal.unidades')-v('leitores.efeito.unidades'),,vinculado,
+A3-0615,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,leitores.resposta_principal.alfa,,vinculado,
+A3-0616,,,,parametro,nível do limite exato unilateral
+A3-0617,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,leitores.resposta_principal.limite_superior_95_taxa_desacordo,pct,vinculado,
+A3-0618,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,leitores.efeito.unidades,,vinculado,
+A3-0619,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,leitores.efeito.alfa,,vinculado,
+A3-0620,data/processed/artigo_03/dou/leitura/conferencia/matriz_confusao.json,comum.atos,,vinculado,
+A3-0621,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,maquina_vs_humano.resposta_principal.comuns_agente_humano.alfa_medio,,vinculado,
+A3-0622,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,maquina_vs_humano.resposta_principal.leitor_unico_agente.unidades,,vinculado,
+A3-0623,data/processed/artigo_03/dou/leitura/conferencia/matriz_confusao.json,unico_sem_ancora.atos,,vinculado,
+A3-0624,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,maquina_vs_humano.resposta_principal.leitor_unico_agente.alfa,,vinculado,
+A3-0625,,,,parametro,nível do intervalo de bootstrap
+A3-0626,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,maquina_vs_humano.resposta_principal.leitor_unico_agente.ic95[0],,vinculado,
+A3-0627,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,maquina_vs_humano.resposta_principal.leitor_unico_agente.ic95[1],,vinculado,
+A3-0628,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,maquina_vs_humano.resposta_principal.leitor_unico_agente.acordo,pct,vinculado,
+A3-0629,data/processed/artigo_03/dou/leitura/conferencia/matriz_confusao.json,todos.atos,,vinculado,
+A3-0630,data/processed/artigo_03/dou/leitura/conferencia/matriz_confusao.json,todos.acordo,,vinculado,
+A3-0631,data/processed/artigo_03/dou/leitura/conferencia/matriz_confusao.json,todos.matriz_modelo_x_humano.Sim.Sim,,vinculado,uma marcação sem par humano em Sim.Não e duas em Sim.Dúvida; Não.Sim é zero
+A3-0632,data/processed/artigo_03/dou/leitura/conferencia/matriz_confusao.json,todos.matriz_modelo_x_humano.Não.Não,,vinculado,
+A3-0633,data/processed/artigo_03/dou/h1_publicacao.json,referencia.sim,,vinculado,
+A3-0634,data/processed/artigo_03/dou/h1_publicacao.json,referencia.por_efeito.Consolidação.atos,,vinculado,primeiro_ano 2002 e ultimo_ano 2004 na mesma chave
+A3-0637,data/processed/artigo_03/dou/h1_publicacao.json,=v('referencia.por_efeito.Anulação.atos')+v('referencia.por_efeito.Revogação.atos'),,vinculado,
+A3-0638,data/processed/artigo_03/dou/h1_publicacao.json,=v('referencia.por_efeito.Anulação.de_2005_em_diante')+v('referencia.por_efeito.Revogação.de_2005_em_diante'),,vinculado,último ano 2025 em referencia.por_efeito.Anulação.ultimo_ano
+A3-0641,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos,,vinculado,mantidos_fora_da_referencia é zero
+A3-0642,data/processed/artigo_03/dou/h1_publicacao.json,portao2.sim_na_referencia,,vinculado,
+A3-0643,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato[0],,vinculado,
+A3-0644,,,,parametro,nível do intervalo de Wilson
+A3-0645,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato[1][0],,vinculado,
+A3-0646,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato[1][1],,vinculado,
+A3-0647,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos_e_ligados,,vinculado,
+A3-0648,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato_e_ligacao[0],,vinculado,
+A3-0649,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato_e_ligacao[1][0],,vinculado,
+A3-0650,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato_e_ligacao[1][1],,vinculado,
+A3-0651,,,,parametro,"limiar registrado do portão 2, protocolo 2.1 seção 11"
+A3-0652,,,,parametro,limiar registrado do portão 2
+A3-0653,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mantidos_sem_ligacao,,vinculado,
+A3-0654,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mantidos_sem_ligacao_por_motivo.nome_sem_par,,vinculado,
+A3-0655,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mantidos_sem_ligacao_por_motivo.nome_sem_municipio,,vinculado,
+A3-0656,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mantidos_sem_ligacao_por_motivo.ligacao_suspeita,,vinculado,
+A3-0657,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,atos_com_codigo_citado,,vinculado,
+A3-0658,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos,,vinculado,
+A3-0659,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,depois_2004.mencoes,,vinculado,
+A3-0661,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,depois_2004.mencoes_com_codigo,,vinculado,
+A3-0662,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.sem_par_com_nome_unico_em_outro_municipio,,vinculado,
+A3-0663,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mencoes_sem_par,,vinculado,
+A3-0664,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato[0],,vinculado,
+A3-0665,,,,parametro,limiar registrado do portão 2
+A3-0666,data/processed/artigo_03/dou/h1_publicacao.json,=-(-0.8*v('portao2.sim_na_referencia')//1)-v('portao2.mantidos_e_ligados'),,vinculado,"menor número de ligações a mais para a recuperação chegar a 0,80"
+A3-0667,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mantidos_sem_ligacao,,vinculado,
+A3-0668,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mantidos_sem_ligacao,,vinculado,
+A3-0671,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,veredictos.Ligar,,vinculado,
+A3-0672,data/processed/artigo_03/dou/investigacao/veredictos_leitura_2026-11-27.csv,,,documental,"área medida contra a do registro das duas ligações suspeitas, campo motivo dos veredictos (908,9053 e 6.875,39 ha contra o SIPRA)"
+A3-0674,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,veredictos.Ligar,,vinculado,
+A3-0675,data/processed/artigo_03/dou/investigacao/veredictos_leitura_2026-11-27.csv,,,documental,classificação das 41 ligações pelo campo motivo dos veredictos: data de criação igual
+A3-0676,data/processed/artigo_03/dou/investigacao/veredictos_leitura_2026-11-27.csv,,,documental,mesma classificação: data com duas das três partes iguais
+A3-0677,data/processed/artigo_03/dou/investigacao/veredictos_leitura_2026-11-27.csv,,,documental,mesma classificação: nome e município
+A3-0678,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,desvio.recuperacao[0],,vinculado,
+A3-0679,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,desvio.recuperacao[1][0],,vinculado,
+A3-0680,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,desvio.recuperacao[1][1],,vinculado,
+A3-0681,,,,parametro,limiar registrado do portão 2
+A3-0693,data/processed/artigo_03/dou/h1_publicacao.json,H1.universo,,vinculado,com_ato é zero
+A3-0696,,,,parametro,nível do intervalo de Wilson
+A3-0697,data/processed/artigo_03/dou/h1_publicacao.json,H1.ic95_wilson[1],pct,vinculado,
+A3-0700,data/processed/artigo_03/dou/h1_publicacao.json,teto_h1.mencoes_de_consolidacao_sem_ligacao,,vinculado,
+A3-0701,data/processed/artigo_03/dou/h1_publicacao.json,teto_h1.atos_de_consolidacao_perdidos,,vinculado,
+A3-0702,data/processed/artigo_03/dou/h1_publicacao.json,teto_h1.projetos_no_maximo,,vinculado,anos 2002 e 2003 em teto_h1.anos
+A3-0703,data/processed/artigo_03/dou/h1_publicacao.json,teto_h1.fracao_maxima,pct,vinculado,
+A3-0704,data/processed/artigo_03/dou/h1_publicacao.json,teto_h1.projetos_no_maximo,,vinculado,
+A3-0711,data/processed/artigo_03/dou/demonstracao/resumo_emancipacao.json,artigos_lidos,,vinculado,
+A3-0713,data/processed/artigo_03/dou/demonstracao/resumo_emancipacao.json,atos_mantidos,,vinculado,
+A3-0714,data/processed/artigo_03/dou/demonstracao/resumo_emancipacao.json,fora_da_extracao_ampla,,vinculado,leitura dos 135 em desvio_vocabulario_emancipacao.md
+A3-0717,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.lidos,,vinculado,
+A3-0718,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,populacao,,vinculado,
+A3-0720,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,primeira_amostra.lidos,,vinculado,
+A3-0721,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,=v('duas_amostras.lidos')-v('primeira_amostra.lidos'),,vinculado,
+A3-0722,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,populacao,,vinculado,
+A3-0723,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,populacao,,vinculado,
+A3-0724,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.limite_95_pior_divisao,,vinculado,
+A3-0725,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.fracao_limite,pct,vinculado,
+A3-0726,,,,parametro,nível do limite hipergeométrico exato
+A3-0727,data/processed/artigo_03/dou/auditorias/auditoria_falso_positivo_veredictos.csv,|#,,vinculado,
+A3-0728,data/processed/artigo_03/dou/h1_publicacao.json,referencia.modelo_sim_sem_resposta_humana,,vinculado,população da auditoria de falsos positivos (resposta humana Dúvida conta como sem resposta)
+A3-0729,data/processed/artigo_03/dou/auditorias/auditoria_falso_positivo_veredictos.csv,veredicto_leitor=Sim|#,,vinculado,
+A3-0730,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,intermediaria.fdr,,vinculado,
+A3-0731,,,,parametro,nível do intervalo de Clopper-Pearson
+A3-0732,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,intermediaria.fdr_ic95[0],,vinculado,
+A3-0733,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,intermediaria.fdr_ic95[1],,vinculado,
+A3-0734,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,estrita.fdr,,vinculado,
+A3-0735,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,estrita.fdr_ic95[0],,vinculado,
+A3-0736,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,estrita.fdr_ic95[1],,vinculado,
+A3-0737,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,intermediaria.recuperacao_registrada[0],,vinculado,
+A3-0738,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,estrita.recuperacao_registrada[0],,vinculado,
+A3-0739,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,intermediaria.recuperacao_desvio[0],,vinculado,
+A3-0740,data/processed/artigo_03/dou/auditorias/recuperacao_com_auditoria_fp.json,estrita.recuperacao_desvio[0],,vinculado,
+A3-0741,,,,parametro,limiar registrado do portão 2
+A3-0742,data/processed/artigo_03/dou/h1_publicacao.json,=v('referencia.modelo_sim_sem_resposta_humana')-40,,vinculado,203 menos os 40 sorteados
+A3-0743,data/processed/artigo_03/dou/h1_publicacao.json,atos_ligados_ao_universo.projetos_com_ato_de_consolidacao,,vinculado,
+A3-0744,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,desvio.H1.projetos_com_ato_no_universo,,vinculado,
+A3-0759,data/processed/artigo_03/dou/demonstracao/prorrogacoes_consolidacao.json,"=v('por_ano.[""2005""]')+v('por_ano.[""2006""]')+v('por_ano.[""2008""]')",,vinculado,regra fixada antes da execução no próprio script; 2007 sem ato; lista dos atos na saída
+A3-0762,data/processed/artigo_03/dou/demonstracao/prorrogacoes_consolidacao.json,"por_ano.[""2008""]",,vinculado,
+A3-0767,data/processed/artigo_03/dou/auditorias/auditoria_falso_negativo_veredictos.csv,,,documental,"10 resoluções de prorrogação na primeira amostra (FN06, FN07, FN12, FN13, FN16, FN21, FN39, FN42, FN51, FN57) e 3 na confirmatória (FC40, FC51, FC56), pelo campo observacao dos veredictos"
+A3-0768,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.lidos,,vinculado,
+A3-0769,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,desvio.vencidos_sem_ato,,vinculado,
+A3-0770,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_2017_06_01.sem_ato,,vinculado,
+A3-0773,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_2017_06_01.familias_sem_ato,,vinculado,
+A3-0774,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_2021_11_03.sem_ato,,vinculado,
+A3-0777,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_2021_11_03.familias_sem_ato,,vinculado,
+A3-0778,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.sem_ato,,vinculado,
+A3-0781,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.familias_sem_ato,,vinculado,
+A3-0782,data/processed/artigo_03/dou/h1_publicacao.json,=v('quadro_lei_fase07_ato.vencido_depois_2017.fase07_True.sem_ato')+v('quadro_lei_fase07_ato.vencido_depois_2017.fase07_False.sem_ato'),,vinculado,os 1.552 e os 1.104 sem ato; nenhum com ato nas duas classes
+A3-0787,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.sem_ato,,vinculado,
+A3-0790,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fase07,,vinculado,
+A3-0792,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fracao_fase07,pct,vinculado,
+A3-0793,,,,parametro,nível do intervalo de Wilson
+A3-0794,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.ic95[0],pct,vinculado,
+A3-0795,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.ic95[1],pct,vinculado,
+A3-0796,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.por_fase.3,,vinculado,
+A3-0798,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,reversoes_leitura_ampla.2002_2004.atos,,vinculado,
+A3-0801,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,reversoes_leitura_ampla.2005_2017_05.atos,,vinculado,
+A3-0804,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,reversoes_leitura_ampla.2017_06_2021_11.atos,,vinculado,
+A3-0808,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,reversoes_leitura_ampla.depois_2021_11.atos,,vinculado,atos de 2022 e 2025 em atos_lista
+A3-0813,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.sem_ato,,vinculado,
+A3-0814,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,=v('fase_sem_ato.ate_ref.projetos')-v('fase_sem_ato.ate_ref.fase07'),,vinculado,
+A3-0816,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.sem_ato,,vinculado,
+A3-0817,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,=v('fase_sem_ato.ate_ref.projetos')-v('fase_sem_ato.ate_ref.fase07'),,vinculado,
+A3-0820,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,lista_federal.classes.ate_ref.sem_ato,,vinculado,
+A3-0821,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,lista_federal.classes.ate_ref.familias_sem_ato,,vinculado,
+A3-0822,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=min(v('defasagem.mais_1_anos.ate_ref.projetos'),v('defasagem.mais_2_anos.ate_ref.projetos'),v('defasagem.mais_3_anos.ate_ref.projetos'))",,vinculado,
+A3-0823,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=max(v('defasagem.mais_1_anos.ate_ref.projetos'),v('defasagem.mais_2_anos.ate_ref.projetos'),v('defasagem.mais_3_anos.ate_ref.projetos'))",,vinculado,
+A3-0824,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=min(v('defasagem.mais_1_anos.ate_2017_06_01.sem_ato')+v('defasagem.mais_1_anos.ate_2021_11_03.sem_ato')+v('defasagem.mais_1_anos.ate_ref.sem_ato'),v('defasagem.mais_2_anos.ate_2017_06_01.sem_ato')+v('defasagem.mais_2_anos.ate_2021_11_03.sem_ato')+v('defasagem.mais_2_anos.ate_ref.sem_ato'),v('defasagem.mais_3_anos.ate_2017_06_01.sem_ato')+v('defasagem.mais_3_anos.ate_2021_11_03.sem_ato')+v('defasagem.mais_3_anos.ate_ref.sem_ato'))",,vinculado,
+A3-0825,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=max(v('defasagem.mais_1_anos.ate_2017_06_01.sem_ato')+v('defasagem.mais_1_anos.ate_2021_11_03.sem_ato')+v('defasagem.mais_1_anos.ate_ref.sem_ato'),v('defasagem.mais_2_anos.ate_2017_06_01.sem_ato')+v('defasagem.mais_2_anos.ate_2021_11_03.sem_ato')+v('defasagem.mais_2_anos.ate_ref.sem_ato'),v('defasagem.mais_3_anos.ate_2017_06_01.sem_ato')+v('defasagem.mais_3_anos.ate_2021_11_03.sem_ato')+v('defasagem.mais_3_anos.ate_ref.sem_ato'))",,vinculado,
+A3-0830,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.com_ato.fase07,,vinculado,
+A3-0831,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.com_ato.n,,vinculado,
+A3-0833,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.com_ato.parcela_wilson[0],pct,vinculado,
+A3-0834,,,,parametro,nível do intervalo de Wilson
+A3-0835,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.com_ato.parcela_wilson[1],pct,vinculado,
+A3-0836,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.com_ato.parcela_wilson[2],pct,vinculado,
+A3-0837,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.sem_ato.fase07,,vinculado,
+A3-0838,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.sem_ato.n,,vinculado,
+A3-0839,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.sem_ato.parcela_wilson[0],pct,vinculado,
+A3-0840,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.sem_ato.parcela_wilson[1],pct,vinculado,
+A3-0841,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.sem_ato.parcela_wilson[2],pct,vinculado,
+A3-0842,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.diferenca_newcombe[0],,vinculado,
+A3-0843,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.diferenca_newcombe[1],,vinculado,
+A3-0844,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.diferenca_newcombe[2],,vinculado,
+A3-0845,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,registrado.com_ato.fase07,,vinculado,
+A3-0846,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,registrado.com_ato.n,,vinculado,
+A3-0847,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,registrado.sem_ato.fase07,,vinculado,
+A3-0848,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,registrado.sem_ato.n,,vinculado,
+A3-0851,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].com_ato[0]",,vinculado,
+A3-0852,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].com_ato[1]",,vinculado,
+A3-0853,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"=v('bruto.[""ato_desvio|falta_principal""].com_ato[0]')/v('bruto.[""ato_desvio|falta_principal""].com_ato[1]')",pct,vinculado,
+A3-0854,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].sem_ato[0]",,vinculado,
+A3-0855,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].sem_ato[1]",,vinculado,
+A3-0856,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"=v('bruto.[""ato_desvio|falta_principal""].sem_ato[0]')/v('bruto.[""ato_desvio|falta_principal""].sem_ato[1]')",pct,vinculado,
+A3-0857,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].diferenca",neg,vinculado,impresso com sinal negativo
+A3-0858,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].newcombe95[0]",neg,vinculado,impresso com sinal negativo
+A3-0859,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].newcombe95[1]",,vinculado,
+A3-0860,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[0].efeito,neg,vinculado,impresso com sinal negativo
+A3-0861,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[0].ic95[0],neg,vinculado,impresso com sinal negativo
+A3-0862,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[0].ic95[1],,vinculado,
+A3-0863,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[0].refutacoes.placebo,,vinculado,
+A3-0864,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[0].refutacoes.causa_comum_aleatoria,neg,vinculado,impresso com sinal negativo
+A3-0865,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[0].refutacoes.subconjuntos,neg,vinculado,impresso com sinal negativo
+A3-0866,,,,parametro,"fração dos subconjuntos da refutação, desfecho_material.py"
+A3-0867,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,independencia_permutacao.p_valor,,vinculado,
+A3-0868,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"=v('bruto.[""ato_desvio|falta_lacuna""].com_ato[0]')/v('bruto.[""ato_desvio|falta_lacuna""].com_ato[1]')",pct,vinculado,
+A3-0869,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"=v('bruto.[""ato_desvio|falta_lacuna""].sem_ato[0]')/v('bruto.[""ato_desvio|falta_lacuna""].sem_ato[1]')",pct,vinculado,
+A3-0870,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[3].efeito,neg,vinculado,impresso com sinal negativo
+A3-0871,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[3].ic95[0],neg,vinculado,impresso com sinal negativo
+A3-0872,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,ajustado[3].ic95[1],neg,vinculado,impresso com sinal negativo
+A3-0885,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,desvio.com_ato.fase07,,vinculado,
+A3-0887,data/processed/artigo_03/dou/demonstracao/mecanismo_visibilidade.json,=v('desvio.com_ato.n')-v('desvio.com_ato.fase07'),,vinculado,
+A3-0893,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_ate_2017.fase07_True.com_ato,,vinculado,
+A3-0894,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_ate_2017.fase07_True.sem_ato,,vinculado,
+A3-0895,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_ate_2017.fase07_False.com_ato,,vinculado,
+A3-0896,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_ate_2017.fase07_False.sem_ato,,vinculado,
+A3-0899,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_depois_2017.fase07_True.com_ato,,vinculado,
+A3-0900,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_depois_2017.fase07_True.sem_ato,,vinculado,
+A3-0901,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_depois_2017.fase07_False.com_ato,,vinculado,
+A3-0902,data/processed/artigo_03/dou/h1_publicacao.json,quadro_lei_fase07_ato.vencido_depois_2017.fase07_False.sem_ato,,vinculado,
+A3-0904,data/processed/artigo_03/dou/h1_publicacao.json,referencia.sim,,vinculado,
+A3-0905,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos,,vinculado,
+A3-0906,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.atos_ligados,,vinculado,
+A3-0907,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,data_duas_partes.precisao_corrigida,,vinculado,
+A3-0908,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.projetos_ligados,,vinculado,
+A3-0911,data/processed/artigo_03/resultados/confirmatoria.json,h2.ganho,,vinculado,
+A3-0912,data/processed/artigo_03/resultados/confirmatoria.json,h3.ganho,neg,vinculado,impresso com sinal negativo
+A3-0913,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua_registrada.por_classe.antes_do_prazo.estados[0]')+v('itens.agua_registrada.por_classe.antes_do_prazo.estados[2]'))/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,agua pela regra pre-registrada decidida na classe
+A3-0914,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua_registrada.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua_registrada.por_classe.vencido_ate_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]')),pct,vinculado,agua pela regra pre-registrada decidida na classe
+A3-0917,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua_registrada.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua_registrada.por_classe.vencido_depois_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),pct,vinculado,agua pela regra pre-registrada decidida na classe
+A3-0918,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]'))/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,agua com a vacancia limitada decidida na classe
+A3-0919,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]')),pct,vinculado,agua com a vacancia limitada decidida na classe
+A3-0920,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),pct,vinculado,agua com a vacancia limitada decidida na classe
+A3-0921,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.energia.por_classe.antes_do_prazo.estados[0]')+v('itens.energia.por_classe.antes_do_prazo.estados[2]'))/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,"antes do prazo, a triagem nao muda a classe"
+A3-0922,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_ate_2017,pct,vinculado,energia decidida com a triagem por distribuidora
+A3-0923,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_ate_2017,pct,vinculado,energia decidida sem a triagem
+A3-0924,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_depois_2017,pct,vinculado,energia decidida com a triagem por distribuidora
+A3-0925,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_depois_2017,pct,vinculado,energia decidida sem a triagem
+A3-0926,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].decidido_antes_do_prazo,pct,vinculado,"corte de 5 km, lacuna do mapa lida como nao determinado"
+A3-0927,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].decidido_antes_do_prazo,pct,vinculado,"corte de 5 km, lacuna do mapa como esta"
+A3-0928,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.por_classe.antes_do_prazo.estados[2],,vinculado,nao atendidos na classe
+A3-0929,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.por_classe.antes_do_prazo.estados[2],,vinculado,nao atendidos na classe
+A3-0930,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.por_classe.antes_do_prazo.estados[2],,vinculado,nao atendidos na classe
+A3-0931,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].nao_atendidos_antes_do_prazo,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0932,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].nao_atendidos_antes_do_prazo,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0933,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,=v('tabela[2].nao_atendidos_antes_do_prazo')-v('tabela[3].nao_atendidos_antes_do_prazo'),,vinculado,nao atendidos onde o mapa viario pode ter lacuna
+A3-0934,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].nao_atendidos_antes_do_prazo,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0938,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]'))+(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),,vinculado,projetos vencidos
+A3-0939,,,,parametro,"margem 0.10, piso igual ao erro epsilon do protocolo"
+A3-0947,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),,vinculado,projetos antes do prazo
+A3-0948,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua_registrada.por_classe.antes_do_prazo.estados[0]')+v('itens.agua_registrada.por_classe.antes_do_prazo.estados[2]'))/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,agua pela regra pre-registrada decidida na classe
+A3-0949,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]'))/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,agua com a vacancia limitada decidida na classe
+A3-0950,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.energia.por_classe.antes_do_prazo.estados[0]')+v('itens.energia.por_classe.antes_do_prazo.estados[2]'))/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,"antes do prazo, a triagem nao muda a classe"
+A3-0951,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].decidido_antes_do_prazo,pct,vinculado,"corte de 5 km, lacuna do mapa lida como nao determinado"
+A3-0952,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].decidido_antes_do_prazo,pct,vinculado,"corte de 5 km, lacuna do mapa como esta"
+A3-0953,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.por_classe.antes_do_prazo.estados[2],,vinculado,nao atendidos na classe
+A3-0954,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.por_classe.antes_do_prazo.estados[2],,vinculado,nao atendidos na classe
+A3-0955,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.por_classe.antes_do_prazo.estados[2],,vinculado,nao atendidos na classe
+A3-0956,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].nao_atendidos_antes_do_prazo,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0957,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].nao_atendidos_antes_do_prazo,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0960,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]')),,vinculado,projetos vencidos ate 01/06/2017
+A3-0961,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua_registrada.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua_registrada.por_classe.vencido_ate_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]')),pct,vinculado,agua pela regra pre-registrada decidida na classe
+A3-0962,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]')),pct,vinculado,agua com a vacancia limitada decidida na classe
+A3-0963,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_ate_2017,pct,vinculado,energia decidida com a triagem por distribuidora
+A3-0964,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_ate_2017,pct,vinculado,energia decidida sem a triagem
+A3-0965,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].decidido_vencido_ate_2017,pct,vinculado,"corte de 5 km, lacuna do mapa lida como nao determinado"
+A3-0966,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].decidido_vencido_ate_2017,pct,vinculado,"corte de 5 km, lacuna do mapa como esta"
+A3-0967,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.por_classe.vencido_ate_2017.estados[2],,vinculado,nao atendidos na classe
+A3-0968,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.por_classe.vencido_ate_2017.estados[2],,vinculado,nao atendidos na classe
+A3-0969,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[2]')-round((v('data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv::universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_ate_2017')-v('data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv::universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_ate_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.agua.por_classe.vencido_ate_2017.estados[2]'))),,vinculado,sem energia com a triagem: 103 menos os decididos que a triagem desfaz
+A3-0970,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.por_classe.vencido_ate_2017.estados[2],,vinculado,nao atendidos na classe
+A3-0971,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].nao_atendidos_vencido_ate_2017,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0972,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].nao_atendidos_vencido_ate_2017,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0975,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),,vinculado,projetos vencidos depois de 01/06/2017
+A3-0976,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua_registrada.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua_registrada.por_classe.vencido_depois_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),pct,vinculado,agua pela regra pre-registrada decidida na classe
+A3-0977,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]'))/(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),pct,vinculado,agua com a vacancia limitada decidida na classe
+A3-0978,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_depois_2017,pct,vinculado,energia decidida com a triagem por distribuidora
+A3-0979,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_depois_2017,pct,vinculado,energia decidida sem a triagem
+A3-0980,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].decidido_vencido_depois_2017,pct,vinculado,"corte de 5 km, lacuna do mapa lida como nao determinado"
+A3-0981,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].decidido_vencido_depois_2017,pct,vinculado,"corte de 5 km, lacuna do mapa como esta"
+A3-0982,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.por_classe.vencido_depois_2017.estados[2],,vinculado,nao atendidos na classe
+A3-0983,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.por_classe.vencido_depois_2017.estados[2],,vinculado,nao atendidos na classe
+A3-0984,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[2]')-round((v('data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv::universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_depois_2017')-v('data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv::universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_depois_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.agua.por_classe.vencido_depois_2017.estados[2]'))),,vinculado,sem energia com a triagem: 322 menos os decididos que a triagem desfaz
+A3-0985,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.por_classe.vencido_depois_2017.estados[2],,vinculado,nao atendidos na classe
+A3-0986,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].nao_atendidos_vencido_depois_2017,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0987,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].nao_atendidos_vencido_depois_2017,,vinculado,"acesso nao atendido, corte de 5 km"
+A3-0988,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua_registrada.estados[0]')+v('itens.agua_registrada.estados[2]'))/v('projetos'),pct,vinculado,
+A3-0989,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.estados[0]')+v('itens.agua.estados[2]'))/v('projetos'),pct,vinculado,
+A3-0990,data/processed/artigo_03/resultados/descritivos/descritivos.json,agua_intervalo_unitario_nd.agua,,vinculado,nao determinados com o intervalo unitario inteiro
+A3-0991,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.estados[1],,vinculado,
+A3-0992,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.por_classe.antes_do_prazo.largura_quartis[1],,vinculado,largura mediana do intervalo da agua
+A3-0993,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.por_classe.vencido_ate_2017.largura_quartis[1],,vinculado,largura mediana do intervalo da agua
+A3-0996,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.por_classe.vencido_depois_2017.largura_quartis[1],,vinculado,largura mediana do intervalo da agua
+A3-0997,,,,documental,arredondamento dos 174 e 193 da mesma frase
+A3-0998,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_carencia.projetos_que_mudam,,vinculado,
+A3-0999,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_carencia.ic95[0],,vinculado,
+A3-1000,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_carencia.ic95[1],,vinculado,
+A3-1001,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_adequada.projetos_que_mudam,,vinculado,
+A3-1002,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_adequada.ic95[0],,vinculado,
+A3-1003,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_adequada.ic95[1],,vinculado,
+A3-1004,,,,parametro,"nivel do intervalo bootstrap, 2.000 reamostragens por componente conexo"
+A3-1005,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.energia.estados[0]')+v('itens.energia.estados[2]'))/v('projetos'),pct,vinculado,
+A3-1006,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.largura_quartis[1],,vinculado,
+A3-1007,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.posicao_corte_quartis_nd[1],,vinculado,
+A3-1008,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.posicao_corte_quartis_nd[1],1-x,vinculado,priori uniforme no intervalo: probabilidade acima do corte
+A3-1009,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,triagem.distribuidoras_avaliadas,,vinculado,
+A3-1010,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.acesso.estados[0]')+v('itens.acesso.estados[2]'))/v('projetos'),pct,vinculado,
+A3-1011,,,,parametro,4 km no intervalo do acesso
+A3-1012,,,,parametro,6 km no intervalo do acesso
+A3-1013,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.acesso.estados[2],,vinculado,
+A3-1014,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,=v('tabela[2].nao_atendidos_antes_do_prazo')-v('tabela[3].nao_atendidos_antes_do_prazo')+v('tabela[2].nao_atendidos_vencido_ate_2017')-v('tabela[3].nao_atendidos_vencido_ate_2017')+v('tabela[2].nao_atendidos_vencido_depois_2017')-v('tabela[3].nao_atendidos_vencido_depois_2017'),,vinculado,nao atendidos onde o mapa viario pode ter lacuna
+A3-1015,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,=v('tabela[3].nao_atendidos_antes_do_prazo')+v('tabela[3].nao_atendidos_vencido_ate_2017')+v('tabela[3].nao_atendidos_vencido_depois_2017'),,vinculado,
+A3-1016,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.acesso.estados[2],,vinculado,
+A3-1017,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,=(v('tabela[3].nao_atendidos_antes_do_prazo')+v('tabela[3].atendidos_antes_do_prazo')+v('tabela[3].nao_atendidos_vencido_ate_2017')+v('tabela[3].atendidos_vencido_ate_2017')+v('tabela[3].nao_atendidos_vencido_depois_2017')+v('tabela[3].atendidos_vencido_depois_2017'))/v('projetos'),pct,vinculado,lacuna do mapa lida como nao determinado
+A3-1018,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.acesso.estados[0]')+v('itens.acesso.estados[2]'))/v('projetos'),pct,vinculado,
+A3-1019,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.acesso.estados[2],,vinculado,
+A3-1020,data/processed/artigo_03/medidas/acesso_pae_paf.json,pae_paf_nao_atendidos,,vinculado,PAE e PAF com acesso nao atendido
+A3-1021,data/processed/artigo_03/medidas/acesso_pae_paf.json,pae_paf_nao_atendidos_lacuna_mapa,,vinculado,PAE e PAF nao atendidos com possivel lacuna do mapa
+A3-1022,data/processed/artigo_03/medidas/acesso_pae_paf.json,nao_atendidos_lacuna_mapa,,vinculado,nao atendidos onde o mapa viario pode ter lacuna
+A3-1023,data/processed/artigo_03/medidas/acesso_pae_paf.json,pae_paf,,vinculado,PAE e PAF no universo
+A3-1024,data/processed/artigo_03/medidas/acesso_pae_paf.json,pae_paf_norte,,vinculado,PAE e PAF no Norte
+A3-1026,data/processed/artigo_03/resultados/confirmatoria.json,h3.projetos,,vinculado,
+A3-1027,data/processed/artigo_03/resultados/confirmatoria.json,h3.nao_determinados,,vinculado,
+A3-1028,data/processed/artigo_03/resultados/confirmatoria.json,h3.ganho,neg,vinculado,
+A3-1029,,,,parametro,nivel do intervalo bootstrap de H3
+A3-1030,data/processed/artigo_03/resultados/confirmatoria.json,h3.ic95[0],neg,vinculado,
+A3-1031,data/processed/artigo_03/resultados/confirmatoria.json,h3.ic95[1],,vinculado,
+A3-1032,data/processed/artigo_03/resultados/confirmatoria.json,=v('h3.ganho')/v('h3.perda_A'),-x*100,vinculado,ganho relativo a perda do modelo de referencia
+A3-1033,data/processed/artigo_03/resultados/confirmatoria.json,=v('h2.ganho')/v('h2.perda_A'),pct,vinculado,ganho relativo de H2
+A3-1034,data/processed/artigo_03/resultados/h3_poder.json,replicas,,vinculado,
+A3-1035,data/processed/artigo_03/resultados/h3_poder.json,por_beta[5].poder,,vinculado,
+A3-1036,data/processed/artigo_03/resultados/h3_poder.json,por_beta[5].poder_wilson95[0],,vinculado,
+A3-1037,data/processed/artigo_03/resultados/h3_poder.json,por_beta[5].poder_wilson95[1],,vinculado,
+A3-1038,data/processed/artigo_03/resultados/h3_poder.json,menor_ganho_com_poder_0_8,,vinculado,
+A3-1039,data/processed/artigo_03/resultados/h3_poder.json,=2.718281828459045**v('por_beta[5].beta'),,vinculado,razao de chances exp(beta)
+A3-1040,data/processed/artigo_03/resultados/h3_poder.json,por_beta[4].poder,,vinculado,
+A3-1041,data/processed/artigo_03/resultados/h3_poder.json,por_beta[4].poder_wilson95[0],,vinculado,
+A3-1042,data/processed/artigo_03/resultados/h3_poder.json,por_beta[4].poder_wilson95[1],,vinculado,
+A3-1043,data/processed/artigo_03/resultados/h3_poder.json,=2.718281828459045**v('por_beta[4].beta'),,vinculado,razao de chances exp(beta)
+A3-1044,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,idade=0&data_classe=2026-11-03&pureza=proporcional&corte=0.3|ganho,,vinculado,"pureza proporcional, corte 0.3, intervalo acima de zero"
+A3-1045,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,idade=0&data_classe=2026-11-03&pureza=proporcional&corte=0.7|ganho,,vinculado,"pureza proporcional, corte 0.7, intervalo acima de zero"
+A3-1046,data/processed/artigo_03/resultados/confirmatoria.json,h4.projetos_puros,,vinculado,
+A3-1047,data/processed/artigo_03/resultados/confirmatoria.json,h4.correlacoes[0],,vinculado,
+A3-1048,data/processed/artigo_03/resultados/confirmatoria.json,h4.correlacoes[1],,vinculado,
+A3-1051,data/processed/artigo_03/resultados/descritivos/descritivos.json,projetos,,vinculado,
+A3-1052,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.estados[0],,vinculado,
+A3-1053,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.estados[1],,vinculado,
+A3-1054,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.estados[2],,vinculado,
+A3-1055,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.estados[0],,vinculado,
+A3-1056,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.estados[1],,vinculado,
+A3-1057,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.estados[2],,vinculado,
+A3-1058,,,,parametro,margem 0.10 da energia
+A3-1059,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.estados[0],,vinculado,
+A3-1060,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.estados[1],,vinculado,
+A3-1061,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.estados[2],,vinculado,
+A3-1062,,,,parametro,margem 0.10 do acesso
+A3-1063,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.acesso.estados[0],,vinculado,
+A3-1064,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.acesso.estados[1],,vinculado,
+A3-1065,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.acesso.estados[2],,vinculado,
+A3-1066,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.agua_registrada.estados[1]')/v('projetos'),pct,vinculado,
+A3-1067,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.agua.estados[1]')/v('projetos'),pct,vinculado,
+A3-1068,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.agua_registrada.por_classe.antes_do_prazo.estados[1]')/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,
+A3-1069,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.agua.por_classe.antes_do_prazo.estados[1]')/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,
+A3-1070,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.energia.por_classe.antes_do_prazo.estados[0]')/(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),pct,vinculado,
+A3-1071,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.energia.por_classe.vencido_ate_2017.estados[0]')/(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]')),pct,vinculado,
+A3-1074,data/processed/artigo_03/resultados/sensibilidades/c1_agua.csv,=v('mantem=True|#')/v('|#'),pct,vinculado,1.095 de 1.152 combinacoes; a fracao do JSON vem com quatro casas
+A3-1075,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C1.fatorial_combinacoes,,vinculado,
+A3-1076,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,margem=0.1&mantem=True|#,,vinculado,todas as 384 combinacoes da margem aplicada mantem
+A3-1077,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,margem=0.204&mantem=True|#,,vinculado,
+A3-1078,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,margem=0.204|#,,vinculado,combinacoes com a margem 0.204
+A3-1079,,,,parametro,"margem de referencia 0.204, ligacao sem medidor como carencia"
+A3-1080,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,margem=0.57&mantem=True|#,,vinculado,
+A3-1081,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,margem=0.57|#,,vinculado,combinacoes com a margem 0.57
+A3-1082,,,,parametro,"margem de referencia 0.570, Censo Agropecuario de 2017"
+A3-1084,,,,parametro,"margem de referencia 0.570, Censo Agropecuario de 2017"
+A3-1086,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&triagem=False&margem=0.204|dec_antes_do_prazo,pct,vinculado,especificacao principal com a margem 0.204
+A3-1087,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&triagem=False&margem=0.57|dec_antes_do_prazo,pct,vinculado,especificacao principal com a margem 0.570
+A3-1088,data/processed/artigo_03/resultados/sensibilidades/c2_acesso.csv,=v('mantem=True|#')/v('|#'),pct,vinculado,574 de 576 combinacoes; a fracao do JSON vem com quatro casas e cai na metade do degrau
+A3-1089,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C2_acesso.fatorial_combinacoes,,vinculado,
+A3-1090,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,mantem=True|#,,vinculado,combinacoes em que o teste de H3 nao rejeita
+A3-1091,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,|#,,vinculado,combinacoes de H3
+A3-1092,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,idade=0&data_classe=2026-11-03&pureza=proporcional&corte=0.3|ganho,,vinculado,
+A3-1093,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,idade=0&data_classe=2026-11-03&pureza=proporcional&corte=0.7|ganho,,vinculado,
+A3-1094,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C4.por_limiar[0].limiar,pct,vinculado,limiar de setor quase puro
+A3-1095,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C4.por_limiar[1].limiar,pct,vinculado,limiar de setor quase puro
+A3-1096,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C4.por_limiar[2].limiar,pct,vinculado,limiar de setor quase puro
+A3-1097,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].corte_km,,vinculado,corte de acesso deslocado
+A3-1098,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[4].corte_km,,vinculado,corte de acesso deslocado
+A3-1099,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[4].corte_km,,vinculado,corte de acesso deslocado
+A3-1100,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].corte_km,,vinculado,corte de acesso deslocado
+A3-1101,,,,parametro,corte de 5 km do artigo
+A3-1102,,,,parametro,2 km do indice de acesso rural
+A3-1106,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C1.fatorial_combinacoes,,vinculado,
+A3-1107,data/processed/artigo_03/resultados/sensibilidades/c1_agua.csv,=v('mantem=True|#')/v('|#'),pct,vinculado,1.095 de 1.152 combinacoes; a fracao do JSON vem com quatro casas
+A3-1108,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C2_energia.fatorial_combinacoes,,vinculado,
+A3-1109,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C2_energia.fatorial_fracao_mantem,pct,vinculado,
+A3-1110,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C2_acesso.fatorial_combinacoes,,vinculado,
+A3-1111,data/processed/artigo_03/resultados/sensibilidades/c2_acesso.csv,=v('mantem=True|#')/v('|#'),pct,vinculado,574 de 576 combinacoes; a fracao do JSON vem com quatro casas e cai na metade do degrau
+A3-1112,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].corte_km,,vinculado,corte de acesso deslocado
+A3-1113,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[4].corte_km,,vinculado,corte de acesso deslocado
+A3-1114,,,,parametro,desenho: cortes de 2 e 10 km vezes duas leituras da lacuna do mapa
+A3-1115,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,=(v('tabela[0].mantem_C2')+v('tabela[1].mantem_C2')+v('tabela[4].mantem_C2')+v('tabela[5].mantem_C2'))/4,pct,vinculado,casos de 2 e 10 km que mantem a conclusao
+A3-1116,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C3.fatorial_combinacoes,,vinculado,
+A3-1117,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C3.fatorial_fracao_mantem,pct,vinculado,
+A3-1118,,,,parametro,desenho: tres limiares de setor quase puro
+A3-1119,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,C4.fracao_mantem,pct,vinculado,
+A3-1120,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]'))+(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),,vinculado,mesmo vinculo de A3-0931
+A3-1121,data/processed/artigo_03/resultados/descritivos/descritivos.json,projetos,,vinculado,mesmo vinculo de A3-1037
+A3-1122,data/processed/artigo_03/dou/h1_publicacao.json,"=v('fases_por_classe.vencido_ate_2017.por_fase.[""07""]')+v('fases_por_classe.vencido_depois_2017.por_fase.[""07""]')",,vinculado,vencidos na fase 07
+A3-1123,data/processed/artigo_03/dou/h1_publicacao.json,"=(v('fases_por_classe.vencido_ate_2017.por_fase.[""07""]')+v('fases_por_classe.vencido_depois_2017.por_fase.[""07""]'))/(v('fases_por_classe.vencido_ate_2017.projetos')+v('fases_por_classe.vencido_depois_2017.projetos'))",pct,vinculado,vencidos na fase 07 sobre os 6.685 vencidos
+A3-1124,,,,citado,"pereira2018emancipacao, p. 107"
+A3-1125,,,,citado,"pereira2018emancipacao, p. 107"
+A3-1130,data/processed/artigo_03/dou/h1_publicacao.json,atos_ligados_ao_universo.projetos_com_ato_de_consolidacao,,vinculado,mesmo vinculo de A3-0593
+A3-1131,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,desvio.H1.projetos_com_ato_no_universo,,vinculado,mesmo vinculo de A3-0737
+A3-1132,data/processed/artigo_03/dou/h1_publicacao.json,H1.universo,,vinculado,mesmo vinculo de A3-0579
+A3-1135,data/processed/artigo_03/dou/h1_publicacao.json,teto_h1.projetos_no_maximo,,vinculado,mesmo vinculo de A3-0695
+A3-1136,data/processed/artigo_03/dou/h1_publicacao.json,teto_h1.fracao_maxima,pct,vinculado,mesmo vinculo de A3-0696
+A3-1140,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato_e_ligacao[0],,vinculado,mesmo vinculo de A3-0641
+A3-1141,,,,parametro,limiar registrado de recuperacao
+A3-1142,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato[0],pct,vinculado,a regra estreita mantem 221 dos 247 atos de referencia
+A3-1143,data/processed/artigo_03/dou/leitura/conferencia/concordancia_krippendorff.json,maquina_vs_humano.resposta_principal.leitor_unico_agente.alfa,,vinculado,mesmo vinculo de A3-0617
+A3-1144,data/processed/artigo_03/dou/investigacao/recuperacao_desvio.json,veredictos.Ligar,,vinculado,mesmo vinculo de A3-0664
+A3-1145,data/processed/artigo_03/dou/h1_publicacao.json,ligacoes.mantidos_sem_ligacao,,vinculado,mesmo vinculo de A3-0660
+A3-1153,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,mesmo vinculo de A3-0028
+A3-1154,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.familias,,vinculado,mesmo vinculo de A3-0030
+A3-1155,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fase07,,vinculado,mesmo vinculo de A3-0031
+A3-1157,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,=v('desvio.vencidos_sem_ato')-v('data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json::desvio.ate_ref.projetos'),,vinculado,sem ato nos regimes anteriores a 03/11/2021
+A3-1158,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,=v('desvio.familias_sem_ato')-v('data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json::desvio.ate_ref.familias'),,vinculado,familias sem ato nos regimes anteriores
+A3-1159,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,desvio.vencidos_sem_ato,,vinculado,mesmo vinculo de A3-0762
+A3-1160,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,desvio.familias_sem_ato,,vinculado,
+A3-1162,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,registrado.vencidos_sem_ato,,vinculado,
+A3-1163,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,registrado.familias_sem_ato,,vinculado,
+A3-1172,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,depois_2004.mencoes_com_codigo,,vinculado,mesmo vinculo de A3-0116
+A3-1173,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,depois_2004.mencoes,,vinculado,mesmo vinculo de A3-0117
+A3-1174,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,"=(lambda k,n,z:(k/n+z*z/(2*n)-z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('depois_2004.mencoes_com_codigo'),v('depois_2004.mencoes'),1.959963984540054)",pct,vinculado,intervalo de Wilson de 95% recalculado das contagens
+A3-1175,data/processed/artigo_03/dou/demonstracao/rastreabilidade_codigo.json,"=(lambda k,n,z:(k/n+z*z/(2*n)+z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('depois_2004.mencoes_com_codigo'),v('depois_2004.mencoes'),1.959963984540054)",pct,vinculado,intervalo de Wilson de 95% recalculado das contagens
+A3-1179,,,,citado,"grogger2004time, p. 405"
+A3-1186,data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json,atos_com_codigo_citado,,vinculado,mesmo vinculo de A3-0111
+A3-1187,data/processed/artigo_03/dou/h1_publicacao.json,portao2.mantidos,,vinculado,mesmo vinculo de A3-0112
+A3-1197,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,mesmo vinculo de A3-0028
+A3-1198,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fase07,,vinculado,mesmo vinculo de A3-0031
+A3-1200,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,"=v(""fase_sem_ato.ate_ref.projetos"")-v(""fase_sem_ato.ate_ref.fase07"")",,vinculado,mesmo vinculo de A3-0032
+A3-1205,data/processed/artigo_03/dou/demonstracao/prorrogacoes_consolidacao.json,"=v('por_ano.[""2005""]')+v('por_ano.[""2006""]')+v('por_ano.[""2008""]')",,vinculado,mesmo vinculo de A3-0752
+A3-1210,data/processed/artigo_03/judicializacao/auditoria/stj_agregados_auditados.json,universo,,vinculado,acordaos de reforma agraria das turmas de direito publico
+A3-1211,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,desvio.vencidos_sem_ato,,vinculado,mesmo vinculo de A3-0762
+A3-1212,data/processed/artigo_03/dou/demonstracao/consequencia_saida.json,=v('vencido_ate_2017.algum_item_min')+v('vencido_depois_2017.algum_item_min'),,vinculado,vencidos sem ato que carecem de ao menos um item
+A3-1213,data/processed/artigo_03/dou/demonstracao/consequencia_saida.json,=v('vencido_ate_2017.algum_item_max')+v('vencido_depois_2017.algum_item_max'),,vinculado,vencidos sem ato que carecem de ao menos um item
+A3-1214,data/processed/artigo_03/dou/demonstracao/consequencia_saida.json,=v('vencido_ate_2017.algum_item_min_familias')+v('vencido_depois_2017.algum_item_min_familias'),,vinculado,vencidos sem ato que carecem de ao menos um item
+A3-1215,data/processed/artigo_03/dou/demonstracao/consequencia_saida.json,=v('vencido_ate_2017.algum_item_max_familias')+v('vencido_depois_2017.algum_item_max_familias'),,vinculado,vencidos sem ato que carecem de ao menos um item
+A3-1218,data/processed/artigo_03/dou/demonstracao/consequencia_saida.json,vencido_depois_2017.algum_item_min,,vinculado,
+A3-1219,data/processed/artigo_03/dou/demonstracao/consequencia_saida.json,vencido_depois_2017.algum_item_max,,vinculado,
+A3-1220,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.por_classe.vencido_depois_2017.estados[2],,vinculado,mesmo vinculo de A3-0975
+A3-1221,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.por_classe.vencido_depois_2017.estados[2],,vinculado,mesmo vinculo de A3-0978
+A3-1222,,,,parametro,"margem 0.10, piso igual ao erro epsilon do protocolo"
+A3-1223,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].nao_atendidos_vencido_depois_2017,,vinculado,mesmo vinculo de A3-0979
+A3-1224,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].nao_atendidos_vencido_depois_2017,,vinculado,mesmo vinculo de A3-0980
+A3-1227,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"=v('bruto.[""ato_desvio|falta_principal""].com_ato[0]')/v('bruto.[""ato_desvio|falta_principal""].com_ato[1]')",pct,vinculado,mesmo vinculo de A3-0846
+A3-1228,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"=v('bruto.[""ato_desvio|falta_principal""].sem_ato[0]')/v('bruto.[""ato_desvio|falta_principal""].sem_ato[1]')",pct,vinculado,mesmo vinculo de A3-0849
+A3-1229,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].diferenca",neg,vinculado,mesmo vinculo de A3-0850
+A3-1230,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].newcombe95[0]",neg,vinculado,mesmo vinculo de A3-0851
+A3-1231,data/processed/artigo_03/dou/demonstracao/desfecho_material.json,"bruto.[""ato_desvio|falta_principal""].newcombe95[1]",,vinculado,mesmo vinculo de A3-0852
+A3-1234,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato_e_ligacao[0],,vinculado,mesmo vinculo de A3-0641
+A3-1235,,,,parametro,limiar registrado de recuperacao
+A3-1236,data/processed/artigo_03/dou/h1_publicacao.json,H1.universo,,vinculado,mesmo vinculo de A3-0579
+A3-1239,data/processed/artigo_03/dou/h1_publicacao.json,H1.ic95_wilson[1],pct,vinculado,mesmo vinculo de A3-0690
+A3-1241,data/processed/artigo_03/resultados/confirmatoria.json,h2.ganho,,vinculado,mesmo vinculo de A3-0595
+A3-1242,data/processed/artigo_03/resultados/confirmatoria.json,h2.ic95[0],,vinculado,mesmo vinculo de A3-0597
+A3-1243,data/processed/artigo_03/resultados/confirmatoria.json,h2.ic95[1],,vinculado,mesmo vinculo de A3-0598
+A3-1246,data/processed/artigo_03/resultados/confirmatoria.json,h3.ganho,neg,vinculado,mesmo vinculo de A3-1014
+A3-1247,data/processed/artigo_03/resultados/confirmatoria.json,h3.ic95[0],neg,vinculado,mesmo vinculo de A3-1016
+A3-1248,data/processed/artigo_03/resultados/confirmatoria.json,h3.ic95[1],,vinculado,mesmo vinculo de A3-1017
+A3-1249,data/processed/artigo_03/resultados/confirmatoria.json,h4.correlacoes[0],,vinculado,mesmo vinculo de A3-1033
+A3-1250,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_inf[0],,vinculado,"intervalo de 98,33% (Bonferroni)"
+A3-1251,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_sup[0],,vinculado,
+A3-1252,data/processed/artigo_03/resultados/confirmatoria.json,h4.correlacoes[1],,vinculado,mesmo vinculo de A3-1034
+A3-1253,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_inf[1],,vinculado,
+A3-1254,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_sup[1],,vinculado,
+A3-1255,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.vencido_ate_2017.estados[0]')+v('itens.agua.por_classe.vencido_ate_2017.estados[1]')+v('itens.agua.por_classe.vencido_ate_2017.estados[2]'))+(v('itens.agua.por_classe.vencido_depois_2017.estados[0]')+v('itens.agua.por_classe.vencido_depois_2017.estados[1]')+v('itens.agua.por_classe.vencido_depois_2017.estados[2]')),,vinculado,mesmo vinculo de A3-0931
+A3-1256,data/processed/artigo_03/dou/h1_publicacao.json,"=v('fases_por_classe.vencido_ate_2017.por_fase.[""07""]')+v('fases_por_classe.vencido_depois_2017.por_fase.[""07""]')",,vinculado,vencidos na fase 07
+A3-1258,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,mesmo vinculo de A3-0028
+A3-1259,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fase07,,vinculado,mesmo vinculo de A3-0031
+A3-1263,,,,parametro,corte de 2 km do indice de acesso rural
+A3-1265,data/processed/artigo_03/resultados/h3_poder.json,por_beta[5].poder,,vinculado,mesmo vinculo de A3-1021
+A3-1266,data/processed/artigo_03/resultados/h3_poder.json,=2.718281828459045**v('por_beta[5].beta'),,vinculado,mesmo vinculo de A3-1025
+A3-1267,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,idade=0&data_classe=2026-11-03&pureza=proporcional&corte=0.3|ganho,,vinculado,mesmo vinculo de A3-1030
+A3-1268,data/processed/artigo_03/resultados/sensibilidades/c3_h3.csv,idade=0&data_classe=2026-11-03&pureza=proporcional&corte=0.7|ganho,,vinculado,mesmo vinculo de A3-1031
+A3-1269,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"=min([v('por_k.[""1.48""].por_estrato_da_fracao.[""0.0-0.3""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.3-0.5""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.5-0.7""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.7-0.9""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.9-1.0""].cobertura')])",0.95 if x > 0.95 else x,vinculado,"confere a afirmacao: a menor cobertura entre os estratos, 0,965, fica acima de 0,95"
+A3-1285,data/processed/artigo_03/resultados/figuras/agregados_figuras.json,"validade.[""Western Minas Gerais""].energia",,vinculado,parcela sem unidade consumidora a 100 m
+A3-1286,,,,parametro,faixa de 100 m da medida de energia
+A3-1287,,,,citado,"durante2020infraestrutura, Tabela 9"
+A3-1288,,,,citado,"durante2020infraestrutura, Tabela 9"
+A3-1291,,,,citado,"durante2020infraestrutura, Tabela 9"
+A3-1292,,,,citado,"durante2020infraestrutura, Tabela 9"
+A3-1296,,,,parametro,"margem 0.10, piso igual ao erro epsilon do protocolo"
+A3-1297,data/processed/artigo_03/resultados/descritivos/descritivos.json,=(v('itens.agua.por_classe.antes_do_prazo.estados[0]')+v('itens.agua.por_classe.antes_do_prazo.estados[1]')+v('itens.agua.por_classe.antes_do_prazo.estados[2]')),,vinculado,mesmo vinculo de A3-0940
+A3-1299,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2011 a 2018|com_perimetro,,vinculado,
+A3-1300,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2011 a 2018|projetos,,vinculado,
+A3-1303,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2011 a 2018|cobertura,pct,vinculado,
+A3-1304,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2019 em diante|com_perimetro,,vinculado,mesmo vinculo de A3-0187
+A3-1305,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2019 em diante|projetos,,vinculado,mesmo vinculo de A3-0188
+A3-1307,data/processed/artigo_03/auditoria/a_cobertura_por_faixa_ano.csv,faixa_ano=2019 em diante|cobertura,pct,vinculado,mesmo vinculo de A3-0186
+A3-1308,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,mesmo vinculo de A3-0028
+A3-1309,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.familias,,vinculado,mesmo vinculo de A3-0030
+A3-1314,data/processed/artigo_03/dou/demonstracao/incerteza_afastamento.json,fase_sem_ato.ate_ref.fase07,,vinculado,mesmo vinculo de A3-0031
+A3-1316,data/processed/artigo_03/dou/demonstracao/familias_sem_ato.json,=v('desvio.vencidos_sem_ato')-v('data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json::desvio.ate_ref.projetos'),,vinculado,mesmo vinculo de A3-1143
+A3-1319,data/processed/artigo_03/dou/h1_publicacao.json,portao2.recuperacao_ato_e_ligacao[0],pct,vinculado,recuperacao com ligacao pela regra registrada
+A3-1320,,,,parametro,limiar registrado de recuperacao
+A3-1321,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.lidos,,vinculado,mesmo vinculo de A3-0710
+A3-1322,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,populacao,,vinculado,mesmo vinculo de A3-0711
+A3-1324,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.limite_95_pior_divisao,,vinculado,mesmo vinculo de A3-0034
+A3-1325,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,populacao,,vinculado,mesmo vinculo de A3-0711
+A3-1326,data/processed/artigo_03/dou/auditorias/limite_falso_negativo.json,duas_amostras.fracao_limite,pct,vinculado,mesmo vinculo de A3-0037
+A3-1327,,,,parametro,nivel do limite superior de falsos negativos
+A3-1328,data/processed/artigo_03/dou/demonstracao/classes_sem_ato.json,desvio.ate_ref.projetos,,vinculado,mesmo vinculo de A3-0028
+A3-1329,data/processed/artigo_03/resultados/descritivos/descritivos.json,"=min([(v('itens.energia.por_classe.antes_do_prazo.estados[0]')+v('itens.energia.por_classe.antes_do_prazo.estados[2]'))/(v('itens.energia.por_classe.antes_do_prazo.estados[0]')+v('itens.energia.por_classe.antes_do_prazo.estados[1]')+v('itens.energia.por_classe.antes_do_prazo.estados[2]')),(v('itens.energia.por_classe.vencido_ate_2017.estados[0]')+v('itens.energia.por_classe.vencido_ate_2017.estados[2]'))/(v('itens.energia.por_classe.vencido_ate_2017.estados[0]')+v('itens.energia.por_classe.vencido_ate_2017.estados[1]')+v('itens.energia.por_classe.vencido_ate_2017.estados[2]')),(v('itens.energia.por_classe.vencido_depois_2017.estados[0]')+v('itens.energia.por_classe.vencido_depois_2017.estados[2]'))/(v('itens.energia.por_classe.vencido_depois_2017.estados[0]')+v('itens.energia.por_classe.vencido_depois_2017.estados[1]')+v('itens.energia.por_classe.vencido_depois_2017.estados[2]'))])",int(x*100),vinculado,"menor fracao de energia decidida entre as classes, 79,5% antes do prazo; piso, porque o texto diz at least"
+A3-1330,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=min([v('tabela[3].decidido_antes_do_prazo'),v('tabela[3].decidido_vencido_ate_2017'),v('tabela[3].decidido_vencido_depois_2017')])",int(x*100),vinculado,"menor fracao de acesso decidida entre as classes, 60,7%; piso, porque o texto diz at least"
+A3-1331,,,,documental,versao 2.1 do protocolo registrado
+A3-1338,,,,documental,numero do processo do acordo
+A3-1341,data/processed/artigo_03/medidas/aplicacao_k.json,pior_caso_vacancia.pureza_minima_zero,,vinculado,
+A3-1342,data/processed/artigo_03/medidas/aplicacao_k.json,pior_caso_vacancia.projetos,,vinculado,
+A3-1343,,,,formula,"intervalo [0,1]"
+A3-1344,,,,formula,"intervalo [0,1]"
+A3-1347,data/processed/artigo_03/medidas/calibracao_vacancia.json,setores_dominados,,vinculado,
+A3-1348,,,,parametro,setor dominado: um projeto com ao menos 90% dos domicilios
+A3-1349,data/processed/artigo_03/medidas/calibracao_vacancia.json,taxa_vagos_dominados,,vinculado,
+A3-1350,data/processed/artigo_03/medidas/calibracao_vacancia.json,taxa_vagos_rurais_sem_projeto,,vinculado,
+A3-1351,data/processed/artigo_03/medidas/calibracao_vacancia.json,municipios,,vinculado,
+A3-1352,data/processed/artigo_03/medidas/calibracao_vacancia.json,k50,,vinculado,mediana ponderada da razao de vacancia
+A3-1353,,,,parametro,percentil 95
+A3-1354,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,percentil 95 ponderado da razao de vacancia
+A3-1355,,,,parametro,percentil 95
+A3-1356,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,percentil 95 ponderado da razao de vacancia
+A3-1357,data/processed/artigo_03/medidas/calibracao_vacancia.json,k50,,vinculado,mediana ponderada da razao de vacancia
+A3-1358,,,,parametro,k = 1 na sensibilidade
+A3-1359,data/processed/artigo_03/medidas/calibracao_vacancia.json,"m_quantis_ponderados.[""0.99""]",,vinculado,percentil 99 ponderado
+A3-1360,,,,parametro,percentil 99
+A3-1361,,,,parametro,cobertura alvo de 95% do teto do Cadastro Unico
+A3-1363,data/processed/artigo_03/medidas/calibracao_vacancia.json,municipios,,vinculado,
+A3-1364,,,,parametro,"razao 1, vacancia igual a dos setores rurais sem projeto"
+A3-1365,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,percentil 95 ponderado da razao de vacancia
+A3-1366,,,,parametro,percentil 95
+A3-1368,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.largura_quartis[1],,vinculado,largura mediana sem limite de vacancia
+A3-1369,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.largura_quartis[1],,vinculado,largura mediana com k = 1.48
+A3-1370,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,percentil 95 ponderado da razao de vacancia
+A3-1371,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua_registrada.estados[1],,vinculado,
+A3-1372,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.estados[1],,vinculado,
+A3-1373,data/processed/artigo_03/resultados/descritivos/descritivos.json,agua_intervalo_unitario_nd.agua_registrada,,vinculado,"nao determinados com intervalo [0,1] pela regra pre-registrada: 2.848 de pureza minima zero e 317 com pureza positiva"
+A3-1374,data/processed/artigo_03/resultados/descritivos/descritivos.json,agua_intervalo_unitario_nd.agua,,vinculado,
+A3-1375,,,,parametro,percentil 95
+A3-1376,data/processed/artigo_03/resultados/estreitamento/cobertura_k.json,"=min([v('[""0.0""].[""0.72""].cobertura_minima'),v('[""0.0""].[""1.0""].cobertura_minima'),v('[""0.0""].[""1.48""].cobertura_minima'),v('[""0.0""].[""2.58""].cobertura_minima'),v('[""0.0""].[""inf""].cobertura_minima'),v('[""0.1""].[""0.72""].cobertura_minima'),v('[""0.1""].[""1.0""].cobertura_minima'),v('[""0.1""].[""1.48""].cobertura_minima'),v('[""0.1""].[""2.58""].cobertura_minima'),v('[""0.1""].[""inf""].cobertura_minima')])",0.96 if x > 0.96 else x,vinculado,"confere a afirmacao: a menor cobertura minima entre os k e os erros, 0,9636, fica acima de 0,96"
+A3-1377,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,percentil 95 ponderado da razao de vacancia
+A3-1378,,,,parametro,faixa de 100 m da medida de energia
+A3-1379,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.vies_confirmatoria_bdgd_menos_cadunico.100m,,vinculado,vies medio contra sem energia ou sem medidor
+A3-1380,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.municipios_confirmatoria,,vinculado,
+A3-1381,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.vies_confirmatoria_bdgd_menos_cadunico.0m,,vinculado,
+A3-1382,,,,parametro,faixa de 0 m
+A3-1383,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.vies_confirmatoria_bdgd_menos_cadunico.500m,neg,vinculado,
+A3-1384,,,,parametro,faixa de 500 m
+A3-1385,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.erro_medio_confirmatoria.100m_fixo,,vinculado,
+A3-1386,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.erro_medio_confirmatoria.calibrado_por_uf,,vinculado,faixa escolhida por UF
+A3-1387,data/processed/artigo_03/medidas/margem_energia.json,cadunico.margem_aplicada,,vinculado,piso da margem igual ao erro epsilon
+A3-1388,,,,parametro,percentil 90 das diferencas positivas
+A3-1389,data/processed/artigo_03/medidas/margem_energia.json,cadunico.diferencas_positivas,,vinculado,
+A3-1390,data/processed/artigo_03/medidas/margem_energia.json,cadunico.municipios,,vinculado,
+A3-1391,data/processed/artigo_03/medidas/margem_energia.json,cadunico.margem_medida,,vinculado,
+A3-1392,data/processed/artigo_03/medidas/margem_energia.json,cadunico.margem_aplicada,,vinculado,piso da margem igual ao erro epsilon
+A3-1393,data/processed/artigo_03/medidas/margem_energia.json,cadunico_com_sem_medidor.margem_medida,,vinculado,
+A3-1395,data/processed/artigo_03/medidas/margem_energia.json,censo_agro_2017.margem_medida,,vinculado,
+A3-1396,,,,citado,"iablonovski2024rai, fator de trafegabilidade entre 0 e 1"
+A3-1397,,,,citado,"iablonovski2024rai, fator de trafegabilidade entre 0 e 1"
+A3-1398,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,triagem.distribuidoras_avaliadas,,vinculado,
+A3-1399,data/processed/artigo_03/resultados/sensibilidades/sensibilidades.json,triagem.marcadas[0],,vinculado,codigo da distribuidora na BDGD
+A3-1400,data/processed/artigo_03/resultados/sensibilidades/triagem_distribuidoras.csv,dist=7019|dif_media,,vinculado,
+A3-1401,data/processed/artigo_03/resultados/sensibilidades/triagem_distribuidoras.csv,dist=7019|municipios,,vinculado,
+A3-1402,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,=round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_antes_do_prazo')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_antes_do_prazo'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[2]')))+round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_ate_2017')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_ate_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[2]')))+round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_depois_2017')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_depois_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[2]'))),,vinculado,"nao atendidos que a triagem passa a nao determinados: 17 e 30 nos vencidos, nenhum antes do prazo"
+A3-1403,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,=v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.estados[2]')-(round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_antes_do_prazo')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_antes_do_prazo'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[2]')))+round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_ate_2017')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_ate_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[2]')))+round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_depois_2017')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_depois_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[2]')))),,vinculado,
+A3-1404,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.energia.estados[2],,vinculado,
+A3-1405,data/processed/artigo_03/resultados/sensibilidades/c2_energia.csv,=round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_antes_do_prazo')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_antes_do_prazo'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.antes_do_prazo.estados[2]')))+round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_ate_2017')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_ate_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_ate_2017.estados[2]')))+round((v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=False|dec_vencido_depois_2017')-v('universo=todos&tamanho=10&idade=0&data_classe=2026-11-03&corte=0.5&bdgd=todas&margem=0.1&triagem=True|dec_vencido_depois_2017'))*(v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[0]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[1]')+v('data/processed/artigo_03/resultados/descritivos/descritivos.json::itens.energia.por_classe.vencido_depois_2017.estados[2]'))),,vinculado,"nao atendidos que a triagem passa a nao determinados: 17 e 30 nos vencidos, nenhum antes do prazo"
+A3-1406,,,,parametro,corte 0.3 da grade da razao ajustada
+A3-1407,,,,parametro,corte 0.5 da grade da razao ajustada
+A3-1408,,,,parametro,corte 0.7 da grade da razao ajustada
+A3-1409,,,,parametro,corte 0.5 da grade da razao ajustada
+A3-1410,data/processed/artigo_03/resultados/descritivos/descritivos.json,m0_classe[3].m0_inferior,,vinculado,
+A3-1411,data/processed/artigo_03/resultados/descritivos/descritivos.json,m0_classe[3].m0_superior,,vinculado,
+A3-1412,data/processed/artigo_03/resultados/descritivos/descritivos.json,m0_classe[4].m0_inferior,,vinculado,
+A3-1413,data/processed/artigo_03/resultados/descritivos/descritivos.json,m0_classe[4].m0_superior,,vinculado,
+A3-1416,data/processed/artigo_03/resultados/descritivos/descritivos.json,m0_classe[5].m0_inferior,,vinculado,
+A3-1417,data/processed/artigo_03/resultados/descritivos/descritivos.json,m0_classe[5].m0_superior,,vinculado,
+A3-1418,,,,parametro,faixa de 100 m da medida de energia
+A3-1419,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.vies_confirmatoria_bdgd_menos_cadunico.100m,,vinculado,vies medio contra sem energia ou sem medidor
+A3-1420,data/processed/artigo_03/resultados/estreitamento/viabilidade_cadunico.json,energia_sem_energia_ou_sem_medidor.erro_medio_confirmatoria.100m_fixo,,vinculado,"cerca de 0,1"
+A3-1421,data/processed/artigo_03/resultados/figuras/agregados_figuras.json,"=v('validade.[""Southern Pará (Marabá)""].energia_lo')-v('validade.[""Southern Pará (Marabá)""].publicado_sem_energia')",x*100,vinculado,pontos entre o limite inferior a 500 m e o publicado
+A3-1422,data/processed/artigo_03/resultados/figuras/agregados_figuras.json,"=v('validade.[""Western Minas Gerais""].energia_lo')-v('validade.[""Western Minas Gerais""].publicado_sem_energia')",int(x*100),vinculado,"mais de 18 pontos, piso"
+A3-1423,,,,parametro,faixa de 100 m da medida de energia
+A3-1429,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].corte_km,,vinculado,
+A3-1431,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[4].corte_km,,vinculado,
+A3-1432,,,,parametro,banda de 1 km de cada lado do corte
+A3-1433,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=min([v('tabela[0].decidido_antes_do_prazo'),v('tabela[0].decidido_vencido_ate_2017'),v('tabela[0].decidido_vencido_depois_2017')])",pct,vinculado,menor fracao decidida entre as classes
+A3-1434,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=max([v('tabela[0].decidido_antes_do_prazo'),v('tabela[0].decidido_vencido_ate_2017'),v('tabela[0].decidido_vencido_depois_2017')])",pct,vinculado,maior fracao decidida entre as classes
+A3-1435,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=min([v('tabela[4].decidido_antes_do_prazo'),v('tabela[4].decidido_vencido_ate_2017'),v('tabela[4].decidido_vencido_depois_2017')])",pct,vinculado,menor fracao decidida entre as classes
+A3-1436,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=max([v('tabela[4].decidido_antes_do_prazo'),v('tabela[4].decidido_vencido_ate_2017'),v('tabela[4].decidido_vencido_depois_2017')])",pct,vinculado,maior fracao decidida entre as classes
+A3-1437,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[4].corte_km,,vinculado,
+A3-1438,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=min([v('tabela[5].decidido_antes_do_prazo'),v('tabela[5].decidido_vencido_ate_2017'),v('tabela[5].decidido_vencido_depois_2017')])",pct,vinculado,menor fracao decidida entre as classes
+A3-1439,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=max([v('tabela[5].decidido_antes_do_prazo'),v('tabela[5].decidido_vencido_ate_2017'),v('tabela[5].decidido_vencido_depois_2017')])",pct,vinculado,maior fracao decidida entre as classes
+A3-1440,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].corte_km,,vinculado,
+A3-1441,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"por_corte.[""2""].lacuna_mapa",,vinculado,projetos sem domicilio a 2 km de via mapeada
+A3-1442,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].corte_km,,vinculado,
+A3-1443,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=min([v('tabela[1].decidido_antes_do_prazo'),v('tabela[1].decidido_vencido_ate_2017'),v('tabela[1].decidido_vencido_depois_2017')])",pct,vinculado,menor fracao decidida entre as classes
+A3-1444,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=max([v('tabela[1].decidido_antes_do_prazo'),v('tabela[1].decidido_vencido_ate_2017'),v('tabela[1].decidido_vencido_depois_2017')])",pct,vinculado,maior fracao decidida entre as classes
+A3-1445,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].nao_atendidos_antes_do_prazo,,vinculado,
+A3-1446,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].nao_atendidos_antes_do_prazo,,vinculado,
+A3-1447,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[4].nao_atendidos_antes_do_prazo,,vinculado,
+A3-1448,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[0].corte_km,,vinculado,
+A3-1449,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[2].corte_km,,vinculado,
+A3-1450,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[4].corte_km,,vinculado,
+A3-1451,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[1].nao_atendidos_antes_do_prazo,,vinculado,
+A3-1452,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[3].nao_atendidos_antes_do_prazo,,vinculado,
+A3-1453,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,tabela[5].nao_atendidos_antes_do_prazo,,vinculado,
+A3-1454,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=min([v('tabela[0].nao_atendidos_antes_do_prazo'),v('tabela[1].nao_atendidos_antes_do_prazo'),v('tabela[2].nao_atendidos_antes_do_prazo'),v('tabela[3].nao_atendidos_antes_do_prazo'),v('tabela[4].nao_atendidos_antes_do_prazo'),v('tabela[5].nao_atendidos_antes_do_prazo')])",,vinculado,
+A3-1455,data/processed/artigo_03/resultados/sensibilidades/acesso_cortes.json,"=max([v('tabela[0].nao_atendidos_antes_do_prazo'),v('tabela[1].nao_atendidos_antes_do_prazo'),v('tabela[2].nao_atendidos_antes_do_prazo'),v('tabela[3].nao_atendidos_antes_do_prazo'),v('tabela[4].nao_atendidos_antes_do_prazo'),v('tabela[5].nao_atendidos_antes_do_prazo')])",,vinculado,
+A3-1456,,,,parametro,limiar de 90% de setor quase puro
+A3-1457,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,projetos_puros_validados,,vinculado,mesmo vinculo de A3-0562
+A3-1458,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,=v('misturas')/v('projetos_puros_validados'),,vinculado,mesmo vinculo de A3-0563
+A3-1459,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"fracao_do_projeto_no_setor_misturado.[""0.5""]",pct,vinculado,mediana da fracao do projeto no setor misturado
+A3-1460,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"fracao_do_projeto_no_setor_misturado.[""0.1""]",pct,vinculado,percentil 10
+A3-1461,,,,parametro,percentil 10
+A3-1462,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,mesmo vinculo de A3-0564
+A3-1463,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].cobertura",pct,vinculado,mesmo vinculo de A3-0565
+A3-1464,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,misturas,,vinculado,mesmo vinculo de A3-0566
+A3-1465,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].largura_mediana",,vinculado,mesmo vinculo de A3-0567
+A3-1466,data/processed/artigo_03/resultados/descritivos/descritivos.json,projetos,,vinculado,mesmo vinculo de A3-1037
+A3-1467,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.largura_quartis[1],,vinculado,mesmo vinculo de A3-1355
+A3-1468,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].por_estrato_da_fracao.[""0.0-0.3""].cobertura",,vinculado,
+A3-1469,,,,parametro,estrato de 30% da fracao do projeto
+A3-1470,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"=min([v('por_k.[""1.48""].por_estrato_da_fracao.[""0.3-0.5""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.5-0.7""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.7-0.9""].cobertura')])",,vinculado,menor cobertura entre 30% e 90%
+A3-1471,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"=max([v('por_k.[""1.48""].por_estrato_da_fracao.[""0.3-0.5""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.5-0.7""].cobertura'),v('por_k.[""1.48""].por_estrato_da_fracao.[""0.7-0.9""].cobertura')])",,vinculado,maior cobertura entre 30% e 90%
+A3-1472,,,,parametro,estrato de 30% da fracao do projeto
+A3-1473,,,,parametro,limiar de 90% de setor quase puro
+A3-1474,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].por_estrato_da_fracao.[""0.9-1.0""].cobertura",,vinculado,
+A3-1475,,,,parametro,limiar de 90% de setor quase puro
+A3-1476,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,=v('misturas')/v('projetos_puros_validados'),,vinculado,mesmo vinculo de A3-0563
+A3-1477,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,projetos_puros_validados,,vinculado,mesmo vinculo de A3-0562
+A3-1478,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,misturas,,vinculado,mesmo vinculo de A3-0566
+A3-1479,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].cobertura",pct,vinculado,mesmo vinculo de A3-0565
+A3-1480,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,mesmo vinculo de A3-0564
+A3-1481,data/processed/artigo_03/resultados/estreitamento/cobertura_k.json,"[""0.1""].[""1.48""].cobertura_media",pct,vinculado,simulacao com vacancia calibrada e erro de 10%
+A3-1482,,,,parametro,cobertura alvo de 95%
+A3-1483,data/processed/artigo_03/resultados/estreitamento/validacao_mistura.json,"por_k.[""1.48""].largura_mediana",,vinculado,mesmo vinculo de A3-0567
+A3-1484,data/processed/artigo_03/resultados/descritivos/descritivos.json,projetos,,vinculado,mesmo vinculo de A3-1037
+A3-1485,data/processed/artigo_03/resultados/descritivos/descritivos.json,itens.agua.largura_quartis[1],,vinculado,mesmo vinculo de A3-1355
+A3-1486,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1487,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1488,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1489,data/processed/artigo_03/resultados/portao3/simulacao_margem.json,uniforme[6].falso_atendido_media,"round(x,-1)",vinculado,"cerca de 40, media por replica sem margem no corte 0.5"
+A3-1490,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1491,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1492,data/processed/artigo_03/medidas/margem_energia.json,cadunico.margem_medida,,vinculado,mesmo vinculo de A3-1377
+A3-1493,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.energia.estados[0]')/v('projetos'),pct,vinculado,atendidos com a margem 0.10
+A3-1494,data/processed/artigo_03/medidas/margem_energia.json,cadunico_com_sem_medidor.margem_medida,,vinculado,mesmo vinculo de A3-1379
+A3-1495,data/processed/artigo_03/resultados/figuras/agregados_figuras.json,"=v('energia_por_margem.[""0.2038""].atendido')/v('energia_por_margem.[""0.2038""].projetos')",pct,vinculado,atendidos com a margem 0.204
+A3-1496,data/processed/artigo_03/medidas/margem_energia.json,censo_agro_2017.margem_medida,,vinculado,mesmo vinculo de A3-1381
+A3-1498,data/processed/artigo_03/resultados/descritivos/descritivos.json,=v('itens.energia.estados[2]')/v('projetos'),pct,vinculado,"nao atendidos, iguais em toda margem"
+A3-1499,articles/artigo_03_tipologia_indice_modelagem/protocolo_metodologico_A3-F2_v2.1.md,,,documental,"teste de viabilidade de 03/11/2026, transcrito no protocolo 2.1; a saida guardada do teste (viabilidade_2026-11-03.json) nao traz este numero"
+A3-1500,articles/artigo_03_tipologia_indice_modelagem/protocolo_metodologico_A3-F2_v2.1.md,,,documental,"teste de viabilidade de 03/11/2026, transcrito no protocolo 2.1; a saida guardada do teste (viabilidade_2026-11-03.json) nao traz este numero"
+A3-1501,articles/artigo_03_tipologia_indice_modelagem/protocolo_metodologico_A3-F2_v2.1.md,,,documental,"teste de viabilidade de 03/11/2026, transcrito no protocolo 2.1; a saida guardada do teste (viabilidade_2026-11-03.json) nao traz este numero"
+A3-1502,data/processed/artigo_03/resultados/simulacao/viabilidade_2026-11-03.json,"deteccao_dependencia.[""0.4""].poder_fator",x*20,vinculado,17 de 20 replicas com carga 0.4
+A3-1503,articles/artigo_03_tipologia_indice_modelagem/protocolo_metodologico_A3-F2_v2.1.md,,,documental,"teste de viabilidade de 03/11/2026, transcrito no protocolo 2.1; a saida guardada do teste (viabilidade_2026-11-03.json) nao traz este numero"
+A3-1504,data/processed/artigo_03/resultados/simulacao/viabilidade_2026-11-03.json,"=(lambda k,n,z:(k/n+z*z/(2*n)-z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('deteccao_dependencia.[""0.4""].poder_fator')*20,20,1.959963984540054)",,vinculado,Wilson de 95% de 17 em 20
+A3-1505,data/processed/artigo_03/resultados/simulacao/viabilidade_2026-11-03.json,"=(lambda k,n,z:(k/n+z*z/(2*n)+z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('deteccao_dependencia.[""0.4""].poder_fator')*20,20,1.959963984540054)",,vinculado,Wilson de 95% de 17 em 20
+A3-1506,data/processed/artigo_03/resultados/simulacao/viabilidade_2026-11-03.json,vies_setor_puro.puros_no_universo,,vinculado,setor puro antes da definicao congelada no portao 6
+A3-1507,data/processed/artigo_03/resultados/simulacao/viabilidade_2026-11-03.json,vies_setor_puro.menos_de_15_anos_puros,,vinculado,criados depois de 2011
+A3-1509,data/processed/artigo_03/resultados/descritivos/descritivos.json,projetos,,vinculado,mesmo vinculo de A3-1037
+A3-1510,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,limites.pecas,,vinculado,
+A3-1511,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,limites.projetos_conferidos,,vinculado,mesmo vinculo de A3-0553
+A3-1512,,,,parametro,erro relativo de 10% nos domicilios
+A3-1513,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"cobertura.[""0.1""].media",pct,vinculado,mesmo vinculo de A3-0557
+A3-1514,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"cobertura.[""0.2""].media",pct,vinculado,mesmo vinculo de A3-0558
+A3-1515,,,,parametro,erro relativo de 20% nos domicilios
+A3-1516,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"=100*(1-v('cobertura.[""0.1""].media'))",,vinculado,mesmo vinculo de A3-0560
+A3-1517,,,,parametro,1 em 100
+A3-1518,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"=max([v('secao9.mochila[0].projetos'),v('secao9.mochila[1].projetos'),v('secao9.mochila[2].projetos')])",,vinculado,
+A3-1519,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"=max([v('secao9.binomial_max_diferenca'),v('secao9.hipergeometrica_max_diferenca'),v('secao9.mochila[0].diferenca'),v('secao9.mochila[1].diferenca'),v('secao9.mochila[2].diferenca')])",10 if x < 1e-12 else x,vinculado,"confere a afirmacao: a maior diferenca, 1.4e-14, fica abaixo de 10^-12"
+A3-1520,data/processed/artigo_03/resultados/portao7/conferencia_portao7.json,"=max([v('secao9.binomial_max_diferenca'),v('secao9.hipergeometrica_max_diferenca'),v('secao9.mochila[0].diferenca'),v('secao9.mochila[1].diferenca'),v('secao9.mochila[2].diferenca')])",12 if x < 1e-12 else x,vinculado,"confere a afirmacao: a maior diferenca, 1.4e-14, fica abaixo de 10^-12"
+A3-1521,data/processed/artigo_03/resultados/portao7/h4_1000.json,h4.projetos_puros_exploratoria,,vinculado,
+A3-1522,data/processed/artigo_03/resultados/portao7/h4_1000.json,"h4.bonferroni.[""0.0""].taxa",,vinculado,
+A3-1523,data/processed/artigo_03/resultados/portao7/h4_1000.json,"=(lambda k,n,z:(k/n+z*z/(2*n)-z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('h4.bonferroni.[""0.0""].rejeicoes'),v('h4.bonferroni.[""0.0""].replicas'),1.959963984540054)",,vinculado,intervalo de Wilson de 95% recalculado das contagens
+A3-1524,data/processed/artigo_03/resultados/portao7/h4_1000.json,"=(lambda k,n,z:(k/n+z*z/(2*n)+z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('h4.bonferroni.[""0.0""].rejeicoes'),v('h4.bonferroni.[""0.0""].replicas'),1.959963984540054)",,vinculado,intervalo de Wilson de 95% recalculado das contagens
+A3-1525,data/processed/artigo_03/resultados/portao7/h4_1000.json,"h4.bonferroni.[""0.4""].taxa",,vinculado,
+A3-1526,data/processed/artigo_03/resultados/portao7/h4_1000.json,"=(lambda k,n,z:(k/n+z*z/(2*n)-z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('h4.bonferroni.[""0.4""].rejeicoes'),v('h4.bonferroni.[""0.4""].replicas'),1.959963984540054)",,vinculado,intervalo de Wilson de 95% recalculado das contagens
+A3-1527,data/processed/artigo_03/resultados/portao7/h4_1000.json,"=(lambda k,n,z:(k/n+z*z/(2*n)+z*((k/n*(1-k/n)/n+z*z/(4*n*n))**0.5))/(1+z*z/n))(v('h4.bonferroni.[""0.4""].rejeicoes'),v('h4.bonferroni.[""0.4""].replicas'),1.959963984540054)",,vinculado,intervalo de Wilson de 95% recalculado das contagens
+A3-1528,,,,parametro,carga latente de 0.4
+A3-1529,data/processed/artigo_03/resultados/portao7/h4_1000.json,replicas_h4,,vinculado,
+A3-1530,data/processed/artigo_03/resultados/portao3/simulacao_margem.json,parametros.projetos,,vinculado,
+A3-1531,data/processed/artigo_03/resultados/portao3/simulacao_margem.json,parametros.replicas,,vinculado,
+A3-1532,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1533,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1534,,,,parametro,piso da margem e erro maximo de 0.10
+A3-1535,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,mesmo vinculo de A3-0564
+A3-1536,data/processed/artigo_03/resultados/estreitamento/cobertura_k.json,"[""0.1""].[""1.48""].cobertura_media",pct,vinculado,simulacao com vacancia calibrada e erro de 10%
+A3-1537,,,,parametro,erro relativo de 10% nos domicilios
+A3-1538,data/processed/artigo_03/medidas/calibracao_vacancia.json,k95,,vinculado,mesmo vinculo de A3-0564
+A3-1539,,,,parametro,erro relativo de 10% nos domicilios
+A3-1540,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,replicas,,vinculado,
+A3-1541,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,pureza_propria.principal.media,pct,vinculado,
+A3-1542,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,pureza_propria.ablacao.media,pct,vinculado,
+A3-1543,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,intervalo.ablacao.media,pct,vinculado,
+A3-1544,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,faixa_pureza.principal.media,pct,vinculado,
+A3-1545,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,faixa_pureza.ablacao.media,pct,vinculado,
+A3-1546,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,chuva.chuva_carencia.errados_leitura_adequada.media,pct,vinculado,"0,46%, e 0,54% para a chuva como adequada sob a leitura de carencia"
+A3-1547,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,chuva.principal.errados_leitura_adequada.media,pct,vinculado,
+A3-1548,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1553,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1554,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1556,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1557,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1558,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1559,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1560,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1561,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1562,,,,parametro,limites de 1 e 2 domicilios das celulas suprimidas
+A3-1563,,,,parametro,limites de 1 e 2 domicilios das celulas suprimidas
+A3-1564,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1565,,,,documental,numero da parte do artigo na tabela de ablacoes
+A3-1566,,,,parametro,nivel do intervalo bootstrap
+A3-1567,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.intervalo_ponto_central.projetos_que_mudam,,vinculado,
+A3-1568,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.intervalo_ponto_central.ic95[0],,vinculado,
+A3-1569,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.intervalo_ponto_central.ic95[1],,vinculado,
+A3-1570,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,=v('agua.intervalo_ponto_central.projetos_que_mudam')/v('agua.intervalo_ponto_central.estados_principal[1]'),pct,vinculado,mudam sobre os 1.867 nao determinados
+A3-1571,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,"agua.intervalo_ponto_central.transicoes.[""1->0""]",,vinculado,
+A3-1572,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,"agua.intervalo_ponto_central.transicoes.[""1->2""]",,vinculado,
+A3-1573,data/processed/artigo_03/resultados/ablacoes/ablacoes_simulacao.json,intervalo.ablacao.media,pct,vinculado,
+A3-1574,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_carencia.projetos_que_mudam,,vinculado,mesmo vinculo de A3-0991
+A3-1575,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_carencia.ic95[0],,vinculado,mesmo vinculo de A3-0992
+A3-1576,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_carencia.ic95[1],,vinculado,mesmo vinculo de A3-0993
+A3-1577,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_adequada.projetos_que_mudam,,vinculado,mesmo vinculo de A3-0994
+A3-1578,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_adequada.ic95[0],,vinculado,mesmo vinculo de A3-0995
+A3-1579,data/processed/artigo_03/resultados/ablacoes/ablacoes_reais.json,agua.chuva_adequada.ic95[1],,vinculado,mesmo vinculo de A3-0996
+A3-1580,,,,documental,arredondamento dos 174 e 193 da mesma frase
+A3-1581,,,,parametro,90% dos domicilios em setores de pureza minima alta
+A3-1582,,,,parametro,pureza minima de 0.9
+A3-1583,,,,parametro,"ganho minimo de 10% no Brier, criterio registrado"
+A3-1584,,,,parametro,inclinacao de calibracao minima registrada
+A3-1585,,,,parametro,inclinacao de calibracao maxima registrada
+A3-1586,data/processed/artigo_03/resultados/confirmatoria.json,h4.projetos_puros,,vinculado,mesmo vinculo de A3-1032
+A3-1587,data/processed/artigo_03/resultados/confirmatoria.json,h4.correlacoes[0],,vinculado,mesmo vinculo de A3-1033
+A3-1588,,,,formula,"1 - 0.05/3, Bonferroni para tres pares, nivel=1 - 0.05 / 3 em confirmatoria.py"
+A3-1589,,,,parametro,B = 2000 em confirmatoria.py
+A3-1590,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_inf[0],,vinculado,mesmo vinculo de A3-1236
+A3-1591,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_sup[0],,vinculado,mesmo vinculo de A3-1237
+A3-1592,data/processed/artigo_03/resultados/confirmatoria.json,h4.correlacoes[1],,vinculado,mesmo vinculo de A3-1034
+A3-1593,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_inf[1],,vinculado,mesmo vinculo de A3-1239
+A3-1594,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_sup[1],,vinculado,mesmo vinculo de A3-1240
+A3-1595,data/processed/artigo_03/resultados/confirmatoria.json,h4.correlacoes[2],,vinculado,
+A3-1596,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_inf[2],neg,vinculado,
+A3-1597,data/processed/artigo_03/resultados/confirmatoria.json,h4.ic9833_sup[2],,vinculado,
+A3-1598,data/processed/artigo_03/resultados/confirmatoria.json,modelo_auxiliar.brier_modelo,,vinculado,
+A3-1599,data/processed/artigo_03/resultados/confirmatoria.json,modelo_auxiliar.brier_uniforme,,vinculado,
+A3-1600,,,,formula,probabilidade 0 ou 1 quando o intervalo exclui o corte
+A3-1601,,,,formula,probabilidade 0 ou 1 quando o intervalo exclui o corte
+A3-1602,,,,parametro,amostra acima de 10% das familias passa a hipergeometrica
+A3-1603,,,,parametro,teste unilateral a 5%
+A3-1604,,,,parametro,poder de 0.9
+A3-1605,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,projetos_nao_determinados,,vinculado,
+A3-1606,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.1""].quartis_n[1]",,vinculado,mediana de parcelas a 0.1 do corte
+A3-1607,,,,parametro,poder de 0.9
+A3-1608,,,,parametro,distancia 0.1 ao corte
+A3-1609,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.2""].quartis_n[1]",,vinculado,mediana de parcelas a 0.2 do corte
+A3-1610,,,,parametro,distancia 0.2 ao corte
+A3-1611,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.3""].quartis_n[1]",,vinculado,mediana de parcelas a 0.3 do corte
+A3-1612,,,,parametro,distancia 0.3 ao corte
+A3-1613,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.1""].projetos_ate_40",,vinculado,
+A3-1614,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.2""].projetos_ate_40",,vinculado,
+A3-1615,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,projetos_nao_determinados,,vinculado,
+A3-1616,,,,parametro,maximo de 40 parcelas
+A3-1617,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.3""].quartis_n[1]",,vinculado,mediana de parcelas a 0.3 do corte
+A3-1618,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.1""].quartis_n[1]",,vinculado,mediana de parcelas a 0.1 do corte
+A3-1619,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,projetos_nao_determinados,,vinculado,
+A3-1620,data/processed/artigo_03/resultados/descritivos/descritivos.json,agua_intervalo_unitario_nd.agua,,vinculado,mesmo vinculo de A3-1360
+A3-1621,data/processed/artigo_03/resultados/secao9/curvas_custo.json,projetos_nao_determinados,,vinculado,regra pre-registrada
+A3-1622,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,capacidade.acima_da_capacidade,,vinculado,
+A3-1623,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,capacidade.projetos,,vinculado,
+A3-1624,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,capacidade.razao_mediana,,vinculado,
+A3-1625,,,,formula,constante 1 das formulas da entropia e da perda
+A3-1626,,,,formula,constante 1 das formulas da entropia e da perda
+A3-1627,,,,formula,constante 1 das formulas da entropia e da perda
+A3-1628,,,,formula,constante 1 das formulas da entropia e da perda
+A3-1629,,,,parametro,opcao de 0 parcelas por projeto
+A3-1630,,,,parametro,opcao de 5 parcelas por projeto
+A3-1631,,,,parametro,opcao de 10 parcelas por projeto
+A3-1632,,,,parametro,opcao de 20 parcelas por projeto
+A3-1633,,,,parametro,opcao de 40 parcelas por projeto
+A3-1634,,,,parametro,custo fixo de 0 formularios por visita
+A3-1635,,,,parametro,custo fixo de 10 formularios por visita
+A3-1636,,,,parametro,custo fixo de 30 formularios por visita
+A3-1637,,,,parametro,limiar posterior de 0.9
+A3-1638,,,,parametro,limiar posterior de 0.1
+A3-1639,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[3].teto,,vinculado,"cenario do plano de trabalho, incra2026pt482 p. 5"
+A3-1641,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[3].projetos_visitados,,vinculado,
+A3-1642,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,projetos_nao_determinados,,vinculado,
+A3-1643,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[3].decididos_esperados,,vinculado,
+A3-1644,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,=v('curvas[3].decididos_esperados')/v('projetos_nao_determinados'),pct,vinculado,
+A3-1645,data/processed/artigo_03/resultados/secao9/curvas_custo.json,curvas[3].decididos_esperados,,vinculado,regra pre-registrada
+A3-1646,data/processed/artigo_03/resultados/secao9/curvas_custo.json,projetos_nao_determinados,,vinculado,regra pre-registrada
+A3-1647,data/processed/artigo_03/resultados/secao9/curvas_custo.json,=v('curvas[3].decididos_esperados')/v('projetos_nao_determinados'),pct,vinculado,regra pre-registrada
+A3-1648,data/processed/artigo_03/resultados/secao9_k148/curvas_por_grupo.csv,=v('grupo=antes_do_prazo&teto=4393&dimensao=classe|decididos')/v('grupo=antes_do_prazo&teto=4393&dimensao=classe|projetos_nd'),pct,vinculado,
+A3-1649,data/processed/artigo_03/resultados/secao9_k148/curvas_por_grupo.csv,grupo=antes_do_prazo&teto=4393&dimensao=classe|projetos_nd,,vinculado,
+A3-1650,data/processed/artigo_03/resultados/secao9_k148/curvas_por_grupo.csv,=v('grupo=vencido_ate_2017&teto=4393&dimensao=classe|decididos')/v('grupo=vencido_ate_2017&teto=4393&dimensao=classe|projetos_nd'),pct,vinculado,
+A3-1651,data/processed/artigo_03/resultados/secao9_k148/curvas_por_grupo.csv,grupo=vencido_ate_2017&teto=4393&dimensao=classe|projetos_nd,,vinculado,
+A3-1654,data/processed/artigo_03/resultados/secao9_k148/curvas_por_grupo.csv,=v('grupo=vencido_depois_2017&teto=4393&dimensao=classe|decididos')/v('grupo=vencido_depois_2017&teto=4393&dimensao=classe|projetos_nd'),pct,vinculado,
+A3-1655,data/processed/artigo_03/resultados/secao9_k148/curvas_por_grupo.csv,grupo=vencido_depois_2017&teto=4393&dimensao=classe|projetos_nd,,vinculado,
+A3-1656,,,,parametro,"priori Beta(2, 2) centrada"
+A3-1657,,,,parametro,"priori Beta(2, 2) centrada"
+A3-1658,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,decididos_por_priori.centrada,,vinculado,
+A3-1659,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,decididos_por_priori.jeffreys,,vinculado,
+A3-1660,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,=v('decididos_por_priori.centrada')/v('projetos_nao_determinados'),pct,vinculado,
+A3-1661,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,=v('decididos_por_priori.jeffreys')/v('projetos_nao_determinados'),pct,vinculado,
+A3-1662,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,=v('curvas[3].formularios')/v('curvas[3].projetos_visitados'),,vinculado,cerca de 5 parcelas por projeto visitado
+A3-1663,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[3].teto,,vinculado,"cenario do plano de trabalho, incra2026pt482 p. 5"
+A3-1664,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[3].projetos_visitados,,vinculado,
+A3-1665,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.3""].quartis_n[1]",,vinculado,mediana de parcelas a 0.3 do corte
+A3-1666,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,"n_sem_priori.[""0.1""].quartis_n[1]",,vinculado,mediana de parcelas a 0.1 do corte
+A3-1667,,,,parametro,teste unilateral a 5%
+A3-1668,,,,parametro,limiar posterior de 0.9
+A3-1669,,,,parametro,custo fixo de 10 formularios por visita
+A3-1670,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[7].projetos_visitados,,vinculado,custo fixo 10
+A3-1671,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[7].decididos_esperados,,vinculado,
+A3-1672,,,,parametro,custo fixo de 30 formularios por visita
+A3-1673,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[11].projetos_visitados,,vinculado,custo fixo 30
+A3-1674,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[11].decididos_esperados,,vinculado,
+A3-1675,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,curvas[3].teto,,vinculado,"cenario do plano de trabalho, incra2026pt482 p. 5"
+A3-1679,data/processed/artigo_03/resultados/secao9/curvas_custo.json,=v('curvas[3].decididos_esperados')/v('projetos_nao_determinados'),pct,vinculado,regra pre-registrada
+A3-1680,data/processed/artigo_03/resultados/secao9/curvas_custo.json,projetos_nao_determinados,,vinculado,regra pre-registrada
+A3-1681,data/processed/artigo_03/resultados/secao9_k148/curvas_custo.json,=v('curvas[3].decididos_esperados')/v('projetos_nao_determinados'),pct,vinculado,
+A3-1682,data/processed/artigo_03/resultados/secao9_k148/sem_priori.json,projetos_nao_determinados,,vinculado,
+A3-1683,,,,parametro,custo fixo de 10 formularios por visita
+A3-1684,,,,parametro,custo fixo de 30 formularios por visita
+A3-1685,data/processed/artigo_03/judicializacao/auditoria/stj_agregados_auditados.json,universo,,vinculado,mesmo vinculo de A3-1196
+A3-1686,data/processed/artigo_03/judicializacao/auditoria/stj_agregados_auditados.json,por_topico[0][1],,vinculado,obtencao
+A3-1687,data/processed/artigo_03/judicializacao/auditoria/stj_agregados_auditados.json,por_topico[0][2],,vinculado,"obtencao, em porcentagem"
+A3-1688,data/processed/artigo_03/judicializacao/datajud_panorama.json,total,,vinculado,
+A3-1689,,,,documental,numero da hipotese causal 1
+A3-1690,,,,parametro,"divergencia de area acima de 10%, regra do plano"
+A3-1691,,,,documental,numero da hipotese causal 2
+A3-1692,,,,documental,numero da hipotese causal 3 ou forma de ajuste 3
+A3-1693,,,,documental,numero da hipotese causal 4
+A3-1694,,,,documental,numero da hipotese causal 1
+A3-1695,,,,documental,numero da hipotese causal 2
+A3-1696,,,,documental,numero da hipotese causal 4
+A3-1697,,,,documental,numero da hipotese causal 4
+A3-1698,data/processed/artigo_03/causas/busca_completa.json,resumo.rejeicoes_f3_5pct,,vinculado,rejeicoes a 5% na terceira forma de ajuste
+A3-1699,data/processed/artigo_03/causas/busca_completa.json,resumo.estimativas,,vinculado,
+A3-1700,,,,parametro,nivel de 5%
+A3-1701,data/processed/artigo_03/causas/busca_completa.json,resumo.esperadas_ao_acaso,,vinculado,
+A3-1702,data/processed/artigo_03/causas/busca_completa.json,estimativas[18].f3_ef_ano_uf.efeito,pct,vinculado,"unica estimativa apoiada, divergencia de area sobre fase fora do prazo, terceira forma de ajuste"
+A3-1706,,,,documental,numero da hipotese causal 1
+A3-1707,,,,documental,numero da hipotese causal 2
+A3-1709,,,,documental,numero da hipotese causal 3 ou forma de ajuste 3
+A3-1710,,,,documental,numero da hipotese causal 4
+A3-1712,,,,documental,numero da hipotese causal 4
+A3-1716,,,,norma,"IN 106/2021, art. 7, paragrafo 5"
+A3-E001,data/processed/artigo_03/dou/h1_publicacao.json,"=1-v(""data/processed/artigo_03/dou/leitura/conferencia/precisao_ligacao.json::atos_com_codigo_citado"")/v(""portao2.mantidos"")",,vinculado,"atos mantidos sem o codigo do cadastro, 165 de 221"
+A3-E002,data/processed/artigo_03/judicializacao/auditoria/stj_agregados_auditados.json,por_topico[5][1],,vinculado,infraestrutura
+A3-E003,data/processed/artigo_03/judicializacao/datajud_panorama.json,=v('cruzamentos[9][1]')+v('cruzamentos[10][1]')+v('cruzamentos[11][1]')+v('cruzamentos[12][1]'),,vinculado,"Saneamento, Agua e/ou Esgoto, Fornecimento de Energia Eletrica e Energia Eletrica"
+A3-E004,data/processed/artigo_03/judicializacao/auditoria/stj_ligacao_auditada.json,acordaos_ligados,,vinculado,

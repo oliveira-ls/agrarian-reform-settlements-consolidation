@@ -1,0 +1,9 @@
+id,impresso,gravado,exato,arredondado,veredicto,origem
+A3-0565,98.6\%,0.9865,0.9864760302775442,98.6,texto corrigido em 14/12/2026,"conferencia_portao7.py rodado com round de 4 casas desativado, cobertura[""0.2""].media"
+A3-0864,0.032,-0.0315,-0.03152297885092365,-0.032,confere,"desfecho_material.py com round de 4 casas desativado em estima.py, ajustado[0].refutacoes.causa_comum_aleatoria; efeito e demais refutacoes reproduzidos"
+A3-1088,99.7\%,0.9965,0.9965277777777778,99.7,confere,574 de 576 linhas com mantem=True em c2_acesso.csv
+A3-1111,99.7\%,0.9965,0.9965277777777778,99.7,confere,574 de 576 linhas com mantem=True em c2_acesso.csv
+A3-1379,0.005,0.0055,0.005499988898942445,0.005,texto corrigido em 14/12/2026,"viabilidade_cadunico.py com round de 4 casas desativado, energia_sem_energia_ou_sem_medidor.vies_confirmatoria_bdgd_menos_cadunico.100m"
+A3-1412,0.099,0.0985,0.09853561677835691,0.099,confere,"descritivos.py com round de 4 casas desativado, m0_classe[4].m0_inferior"
+A3-1419,0.005,0.0055,0.005499988898942445,0.005,texto corrigido em 14/12/2026,o mesmo valor de A3-1379
+A3-1514,98.6\%,0.9865,0.9864760302775442,98.6,texto corrigido em 14/12/2026,o mesmo valor de A3-0565
