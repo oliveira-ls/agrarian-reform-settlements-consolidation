@@ -98,6 +98,12 @@ Para a leitura automatizada dos atos, foi utilizado o modelo Qwen3.8-27B, quanti
 
 Este artigo apresenta os resultados da pesquisa desenvolvida com base nos dados, procedimentos metodológicos e análises disponibilizados neste repositório.
 
+## Material suplementar
+
+O documento apresenta o detalhamento técnico da pesquisa, incluindo as regras de busca e leitura dos atos oficiais, fórmulas, testes estatísticos, hipóteses, procedimentos metodológicos e análises de sensibilidade.
+
+- [Acessar material suplementar](docs/material_suplementar.pdf)
+
 ## Licença e utilização
 
 A utilização, o compartilhamento e a redistribuição dos materiais disponibilizados neste repositório devem observar as condições de licenciamento aplicáveis a cada arquivo e às respectivas fontes de dados.
