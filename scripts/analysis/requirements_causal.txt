@@ -1,0 +1,13 @@
+# Environment for the DoWhy and EconML steps of the Article 3 chains (dependencia/causal.py, dou/desfecho_material.py,
+# causas/figura_dag_en.py and the exploratory causal search), Python 3.12.3.
+dowhy==0.14
+econml==0.16.0
+matplotlib==3.10.8
+networkx==3.6.1
+numpy==2.4.2
+pandas==3.0.1
+pillow==12.1.1
+pyarrow==23.0.1
+scikit-learn==1.6.1
+scipy==1.15.3
+statsmodels==0.14.6

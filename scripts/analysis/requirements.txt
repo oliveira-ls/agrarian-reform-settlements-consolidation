@@ -1,0 +1,20 @@
+# Article 3 analysis chains (cadeia_medidas.sh, cadeia_resultados.sh), Python 3.12.3, versions of the reproduction run.
+# Graphviz 2.43 (dot) draws the causal graphs. The DoWhy steps use the environment of requirements_causal.txt,
+# given to the chains in PY_DOWHY and PYTHON_CAUSAL.
+duckdb==1.5.0
+geopandas==1.1.3
+krippendorff==0.9.0
+lxml==6.0.2
+matplotlib==3.11.2
+networkx==3.6.1
+numpy==2.5.4
+openpyxl==3.1.2
+pandas==2.3.3
+patsy==1.0.2
+pillow==10.2.0
+pyarrow==23.0.0
+pyogrio==0.12.1
+scikit-learn==1.8.0
+scipy==1.18.1
+shapely==2.1.2
+statsmodels==0.15.0
