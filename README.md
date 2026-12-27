@@ -102,7 +102,7 @@ Este artigo apresenta os resultados da pesquisa desenvolvida com base nos dados,
 
 O documento apresenta o detalhamento técnico da pesquisa, incluindo as regras de busca e leitura dos atos oficiais, fórmulas, testes estatísticos, hipóteses, procedimentos metodológicos e análises de sensibilidade.
 
-- [Acessar material suplementar](docs/material_suplementar.pdf)
+- [Acessar material suplementar](material_suplementar.pdf)
 
 ## Licença e utilização
 
