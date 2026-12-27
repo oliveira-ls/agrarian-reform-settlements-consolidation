@@ -1,14 +1,5 @@
 # Artigo 3, tipologia, índice ou modelagem quantitativa de apoio à priorização
 
-| Campo | Valor |
-| --- | --- |
-| Líder | Pedro Carvalho Brom |
-| Equipe de apoio | Daniel Soares de Souza (elicitação de pesos, monitoramento e avaliação); Lucas Santos de Oliveira (multicritério e robustez); Rafael Venturini Trindade (dados territoriais e recorte) |
-| Itens no quadro | A3-F0 a A3-F6 |
-| Referências e fichamentos | Pasta `02_Artigos/Artigo_03_Tipologia_Indice_Modelagem/Referencias_e_Fichamentos/` no Drive da frente |
-| Manuscrito | Projeto Overleaf do artigo, ligado ao repositório do manuscrito (submódulo em `manuscrito/`) |
-| Status | Ver o quadro do GitHub Projects |
-
 ## Conteúdo da pasta
 
 - O concept note do artigo, no modelo da coordenação, está na pasta do Artigo 3 no Drive da frente.
